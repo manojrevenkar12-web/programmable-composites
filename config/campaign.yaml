@@ -1,0 +1,21 @@
+# Formulation campaign the lab assistant supports: make the laminate conductive through the
+# thickness without hurting interlaminar shear strength, with as little nano-filler as possible.
+version: 2026-11-28.1
+base_laminate: {fibre: carbon-hs, matrix: epoxy-std, Vf: 0.58, interface: 0.85, half_layup: [45, -45, 0, 90, 0, 0]}
+variables:
+  filler: [cnt, gnp]
+  filler_wt: [0.2, 3.0]
+  dispersion_min: [5, 60]        # sonication time before infusion
+spec:
+  log10_sigma_z: {min: 1.2}       # >= 16 S/m through the thickness
+  ilss_mpa: {min: 54.0}           # interlaminar shear strength (short-beam test)
+minimise: filler_wt
+batch: 3                          # specimens the lab can make per day
+budget: 21                        # specimens for the whole campaign (seven lab days)
+confirm_replicates: 3             # a formulation is declared after 3 replicates meet the spec on average
+assistant:
+  start_points: 6                 # space-filling first day(s)
+  candidates: 600                 # random candidate formulations scored per recommendation
+  confirm_probability: 0.85       # confirm a formulation when P(meets spec) is at least this
+  stop_probability: 0.15          # stop when no lighter formulation has at least this chance
+  min_improvement_wt: 0.05        # only look for formulations at least this much lighter

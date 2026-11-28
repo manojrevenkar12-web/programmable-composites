@@ -1,0 +1,34 @@
+# Hidden truth of the simulated lab. Only pcomp.lab reads this file (AGENTS.md, invariant 2).
+name: dev
+seeds: [1, 2, 3, 4, 5]
+
+# The real formulation behaves unlike the micromechanics model in ways nobody wrote down.
+formulation:
+  sim_to_lab_offset: -0.35        # log10 S/m: real specimens conduct less than predicted
+  threshold_shift: {cnt: 1.6, gnp: 0.5}   # poor dispersion raises the percolation threshold by this factor ...
+  dispersion_tau_min: 14.0        # ... decaying with sonication time
+  cnt_breakage: 0.45              # long sonication shortens nanotubes: log10 penalty at 60 min
+  noise_log_sigma: 0.12
+  ilss_base: 61.0
+  ilss_agglomeration: {cnt: 2.4, gnp: 1.1}  # MPa per wt%^2 at poor dispersion
+  ilss_tau_min: 22.0
+  ilss_floor_loss: {cnt: 0.9, gnp: 2.2}     # MPa per wt% even when well dispersed
+  noise_ilss: 1.8
+  viscosity: {cnt: 0.95, gnp: 0.42}         # log viscosity rise per wt%
+  viscosity_limit: 2.1
+  viscosity_sharpness: 8.0
+  seed_jitter: 0.08               # each seed's lab differs a little (resin lot, operator)
+
+# Faults that reach the test-data pipeline, per record.
+data:
+  records_per_seed: 900
+  machines: [UTM-01, UTM-02, DIL-01, FPP-01, SBS-01]
+  fault_rates:
+    unit_slip: 0.012              # modulus entered in MPa where GPa is expected
+    swapped_columns: 0.008        # strength and modulus swapped
+    expired_calibration: 0.015
+    unknown_batch: 0.010          # specimen points at a batch that is not registered
+    duplicate_id: 0.008
+    extra_digit: 0.010            # 1450 typed as 14500
+    wrong_standard: 0.006
+  drift: {machine: UTM-02, day_fraction: 0.12, bias: 0.07}   # a load cell reads 7% high on some days

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+/* A lab notebook, not a SaaS dashboard: warm paper, graphite ink, one cobalt accent for "ours",
+   amber for attention, red only for failures. Every colour and size below is a token. */
+@theme {
+  --color-paper: #f5f2ea;
+  --color-sheet: #fbfaf6;
+  --color-ink: #1c1d1f;
+  --color-graphite: #4a4d52;
+  --color-pencil: #7c7f84;
+  --color-rule: #d9d4c7;
+  --color-rule-soft: #e8e3d6;
+  --color-cobalt: #2c46b8;
+  --color-cobalt-soft: #dfe4f7;
+  --color-amber: #b8741a;
+  --color-amber-soft: #f6e6cc;
+  --color-ok: #2d7a4c;
+  --color-ok-soft: #dcefe3;
+  --color-fail: #b3261e;
+  --color-fail-soft: #f7dcd9;
+
+  /* ply angles: one colour family per direction */
+  --color-ply-0: #1c1d1f;
+  --color-ply-45: #2c46b8;
+  --color-ply-m45: #7d8fe0;
+  --color-ply-90: #b8741a;
+
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1rem;
+  --text-figure: 2rem;
+  --text-figure--line-height: 2.25rem;
+
+  --spacing-gutter: 1.25rem;
+  --spacing-panel: 1.5rem;
+  --radius-card: 0.375rem;
+  --shadow-card: 0 1px 0 rgb(28 29 31 / 0.04), 0 1px 3px rgb(28 29 31 / 0.06);
+}
+
+@utility card {
+  background-color: var(--color-sheet);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--spacing-panel);
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  line-height: var(--text-micro--line-height);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-pencil);
+}
+
+@utility grid-console {
+  display: grid;
+  gap: var(--spacing-gutter);
+  grid-template-columns: minmax(0, 1fr);
+  @media (width >= 64rem) {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+
+@utility grid-tiles {
+  display: grid;
+  gap: var(--spacing-gutter);
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* graph-paper texture behind everything, very faint */
+body {
+  background-image:
+    linear-gradient(var(--color-rule-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-rule-soft) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

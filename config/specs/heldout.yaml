@@ -1,0 +1,37 @@
+# Held-out requirement sets: written before any dev result was studied, run once
+# (reports/heldout.lock). Never tune config/ to these.
+version: 2026-11-28.1
+specs:
+  lightning-zone-1a-skin:
+    note: Leading-edge skin in direct-strike zone 1A; high through-thickness conductivity.
+    panel: {a: 380, b: 200, Nx: -45, Ny: -5, Nxy: 18}
+    require:
+      buckling_factor: {min: 1.0}
+      fpf_factor: {min: 1.5}
+      log10_sigma_z: {min: 1.8}
+    minimise: areal_mass
+  pressure-bulkhead-web:
+    note: Shear-dominated web; buckling under shear with little compression.
+    panel: {a: 420, b: 300, Nx: -8, Ny: -4, Nxy: 30}
+    require:
+      buckling_factor: {min: 1.0}
+      fpf_factor: {min: 1.5}
+    minimise: areal_mass
+  sensor-window-frame:
+    note: Insulating frame around a sensor; dimensional stability along x.
+    panel: {a: 260, b: 260, Nx: -20, Ny: -20, Nxy: 4}
+    require:
+      buckling_factor: {min: 1.0}
+      fpf_factor: {min: 1.5}
+      log10_sigma_z: {max: -6.0}
+      cte_x_ppm: {max: 12.0}
+    minimise: areal_mass
+  battery-tray-floor:
+    note: Battery tray floor; spreads heat along x and shields.
+    panel: {a: 500, b: 320, Nx: -30, Ny: -15, Nxy: 10}
+    require:
+      buckling_factor: {min: 1.0}
+      fpf_factor: {min: 1.5}
+      k_x: {min: 3.0}
+      log10_sigma_z: {min: 1.0}
+    minimise: areal_mass

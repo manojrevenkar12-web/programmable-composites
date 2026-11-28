@@ -1,0 +1,35 @@
+# Data contracts for laboratory test records. A record that breaks a contract is quarantined with a
+# reason; a record that only disagrees with the model is accepted and flagged for review.
+version: 2026-11-28.1
+specimen_id: '^PC\d{2}-B\d{3}-S\d{3}$'
+reference_prefix: 'REF-'
+tests:
+  tensile_0:
+    standards: ["ASTM D3039/D3039M-17"]
+    machines: [UTM-01, UTM-02]
+    fields:
+      modulus_gpa: {min: 8.0, max: 250.0}
+      strength_mpa: {min: 150.0, max: 3500.0}
+    ratio: {numerator: strength_mpa, denominator: modulus_gpa, min: 6.0, max: 35.0}
+    reference: {field: modulus_gpa, certified: 70.0, sd: 0.8}
+  sbs_ilss:
+    standards: ["ASTM D2344/D2344M-22"]
+    machines: [SBS-01]
+    fields:
+      ilss_mpa: {min: 15.0, max: 120.0}
+    reference: {field: ilss_mpa, certified: 60.0, sd: 1.2}
+  cte:
+    standards: ["ASTM E831-19"]
+    machines: [DIL-01]
+    fields:
+      cte_ppm: {min: -5.0, max: 60.0}
+    reference: {field: cte_ppm, certified: 23.1, sd: 0.15}
+  conductivity:
+    standards: ["LAB-EL-07 rev 3"]
+    machines: [FPP-01]
+    fields:
+      log10_sigma: {min: -13.0, max: 5.0}
+    reference: {field: log10_sigma, certified: 2.0, sd: 0.03}
+control_chart_sigmas: 3.0
+model_check_sigmas: 4.0        # flag (not quarantine) a value this many model-sd away from prediction
+model_relative_sd: {modulus_gpa: 0.06, strength_mpa: 0.12, ilss_mpa: 0.06, cte_ppm: 0.25, log10_sigma: 0.25}

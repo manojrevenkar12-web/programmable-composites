@@ -1,0 +1,13 @@
+# Inverse-design settings shared by every method, so they are compared on the same budget.
+version: 2026-11-28.1
+offline_campaign: 2500        # simulations run once per material system, before any request
+online_budget: 40             # high-fidelity simulations allowed per request
+verify_batch: 8               # simulations per round for the platform
+ranking_k: 0.0                # candidates are ranked by the ensemble's mean: every claim is simulated
+                              # anyway, and on dev seeds a pessimistic margin only made designs heavier
+                              # (docs/adr/0003)
+uncertainty_k: 1.645          # one-sided 95%: used by the pessimistic and exploring variants
+explore_slots: 0              # simulations per round spent on optimistic (uncertain) candidates
+ga: {population: 48, generations: 12, elite_share: 0.25}
+cvae_samples: 384
+reference_budget: 1500        # long simulator-only search used to define "best known"

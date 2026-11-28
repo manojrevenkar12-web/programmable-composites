@@ -1,0 +1,2766 @@
+{
+  "campaign": {
+    "assistant": {
+      "excess_filler_pct": 8.28,
+      "failed_specimens": 0.8,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 10.8,
+      "proven_pct": 100.0,
+      "specimens": 19.8
+    },
+    "bayesian-no-physics": {
+      "excess_filler_pct": 14.84,
+      "failed_specimens": 0.8,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 9.6,
+      "proven_pct": 100.0,
+      "specimens": 19.2
+    },
+    "full-factorial": {
+      "excess_filler_pct": 4.2,
+      "failed_specimens": 4.2,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 20.0,
+      "proven_pct": 40.0,
+      "specimens": 20.0
+    },
+    "one-factor-at-a-time": {
+      "excess_filler_pct": 32.2,
+      "failed_specimens": 0.0,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 5.4,
+      "proven_pct": 100.0,
+      "specimens": 5.4
+    }
+  },
+  "data": {
+    "platform": {
+      "by_fault": {
+        "drift": "83/83",
+        "duplicate_id": "37/37",
+        "expired_calibration": "63/63",
+        "extra_digit": "37/43",
+        "swapped_columns": "9/9",
+        "unit_slip": "13/13",
+        "unknown_batch": "47/47",
+        "wrong_standard": "22/22"
+      },
+      "clean_records": 4283,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 317,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 98.1
+    },
+    "ranges": {
+      "by_fault": {
+        "drift": "0/83",
+        "duplicate_id": "0/37",
+        "expired_calibration": "0/63",
+        "extra_digit": "29/43",
+        "swapped_columns": "9/9",
+        "unit_slip": "13/13",
+        "unknown_batch": "0/47",
+        "wrong_standard": "0/22"
+      },
+      "clean_records": 4283,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 317,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 16.1
+    },
+    "schema": {
+      "by_fault": {
+        "drift": "0/83",
+        "duplicate_id": "0/37",
+        "expired_calibration": "0/63",
+        "extra_digit": "0/43",
+        "swapped_columns": "0/9",
+        "unit_slip": "0/13",
+        "unknown_batch": "0/47",
+        "wrong_standard": "0/22"
+      },
+      "clean_records": 4283,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 317,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 0.0
+    }
+  },
+  "design": {
+    "inverse-model": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 11.91,
+      "requests": 20,
+      "seconds_per_request": 0.17,
+      "simulations_per_request": 40.0,
+      "success_pct": 5.0
+    },
+    "platform": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 3.245,
+      "requests": 20,
+      "seconds_per_request": 5.455,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    },
+    "platform-explore": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 3.395,
+      "requests": 20,
+      "seconds_per_request": 7.522,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    },
+    "platform-no-inverse": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 4.196,
+      "requests": 20,
+      "seconds_per_request": 5.339,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    },
+    "platform-no-retrain": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 3.541,
+      "requests": 20,
+      "seconds_per_request": 2.606,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    },
+    "platform-pessimistic": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 5.376,
+      "requests": 20,
+      "seconds_per_request": 5.327,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    },
+    "platform-raw-features": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 4.629,
+      "requests": 20,
+      "seconds_per_request": 3.313,
+      "simulations_per_request": 40.0,
+      "success_pct": 85.0
+    },
+    "random-search": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 20.156,
+      "requests": 20,
+      "seconds_per_request": 0.117,
+      "simulations_per_request": 40.0,
+      "success_pct": 50.0
+    },
+    "simulator-ga": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 20.361,
+      "requests": 20,
+      "seconds_per_request": 0.12,
+      "simulations_per_request": 40.0,
+      "success_pct": 40.0
+    },
+    "surrogate-trusted": {
+      "false_claim_pct": 10.0,
+      "mean_mass_gap_pct": 7.861,
+      "requests": 20,
+      "seconds_per_request": 0.466,
+      "simulations_per_request": 0.0,
+      "success_pct": 90.0
+    },
+    "surrogate-verified": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 7.603,
+      "requests": 20,
+      "seconds_per_request": 0.621,
+      "simulations_per_request": 40.0,
+      "success_pct": 100.0
+    }
+  },
+  "feature_encoding_us": 739.1,
+  "per_seed": {
+    "1": {
+      "campaign": {
+        "_best_possible": "0.96 wt% cnt, 19 min dispersion",
+        "assistant": {
+          "declared": "1.07 wt% cnt, 40 min dispersion",
+          "excess_filler_pct": 11.5,
+          "failed_specimens": 0,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.27 wt% cnt, 31 min dispersion",
+          "excess_filler_pct": 32.3,
+          "failed_specimens": 0,
+          "first_confirmed_after": 9,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 3,
+          "first_confirmed_after": null,
+          "specimens": 20,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.00 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 4.2,
+          "failed_specimens": 0,
+          "first_confirmed_after": 4,
+          "specimens": 4,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.21,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.45, [-45/+45/+45/-45/-45/90/0/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.26,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.47, [-45/+45/-45/+45/+45/-45/90/90/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.75,
+            "seconds": 7.13,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.9% gnp, Vf 0.46, [-45/+45/-45/-45/90/+45/90/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.53,
+            "seconds": 5.15,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% gnp, Vf 0.63, [-45/+45/0/-45/-45/+45/+45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.44,
+            "seconds": 4.74,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.46, [-45/+45/-45/+45/0/90/0/+45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.31,
+            "seconds": 7.59,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.3% cnt, Vf 0.47, [-45/-45/+45/90/+45/-45/+45/90/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.85,
+            "seconds": 7.55,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.0% gnp, Vf 0.46, [-45/-45/+45/90/+45/90/90/0/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.0,
+            "seconds": 8.82,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% gnp, Vf 0.63, [-45/-45/+45/+45/0/-45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.37,
+            "seconds": 7.29,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [-45/+45/+45/-45/-45/0/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.48,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% gnp, Vf 0.60, [-45/-45/+45/-45/+45/-45/+45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.08,
+            "seconds": 5.28,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.9% gnp, Vf 0.47, [+45/-45/-45/90/90/90/-45/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.28,
+            "seconds": 5.16,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/90/90/0/90/0/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.88,
+            "seconds": 4.85,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/-45/-45/90/-45/+45/0/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.67,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.3% cnt, Vf 0.47, [-45/+45/-45/+45/-45/+45/90/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.77,
+            "seconds": 2.51,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.2% gnp, Vf 0.45, [-45/-45/+45/-45/90/+45/90/+45/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.51,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.7% gnp, Vf 0.62, [+45/+45/-45/+45/-45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.08,
+            "seconds": 2.38,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.1% cnt, Vf 0.47, [-45/-45/+45/90/+45/+45/0/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.77,
+            "seconds": 5.16,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.48, [-45/-45/-45/+45/+45/90/0/+45/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 5.25,
+            "seconds": 5.61,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.5% gnp, Vf 0.48, [-45/90/+45/90/-45/+45/-45/+45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.5,
+            "seconds": 5.36,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.64, [-45/+45/0/0/+45/0/-45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.35,
+            "seconds": 5.05,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.45, [-45/+45/+45/-45/90/+45/0/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 3.15,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.7% cnt, Vf 0.48, [-45/-45/+45/90/-45/+45/0/+45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 5.21,
+            "seconds": 4.07,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.29,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.63, [-45/-45/+45/+45/90/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.38,
+            "seconds": 3.32,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% cnt, Vf 0.55, [+45/-45/+45/+45/0/-45/-45/-45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.87,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.0% cnt, Vf 0.46, [+45/0/-45/0/+45/0/-45/0/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.66,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.2% cnt, Vf 0.46, [+45/-45/0/-45/+45/+45/-45/+45/90/90/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 14.09,
+            "seconds": 0.18,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% cnt, Vf 0.52, [+45/-45/+45/+45/+45/-45/-45/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.71,
+            "seconds": 0.39,
+            "sims": 0,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.7% cnt, Vf 0.45, [+45/-45/0/90/+45/-45/-45/+45/0/+45/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.47,
+            "seconds": 0.51,
+            "sims": 0,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.2% gnp, Vf 0.49, [-45/90/90/90/0/-45/+45/0/+45/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.24,
+            "seconds": 0.43,
+            "sims": 0,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.3% cnt, Vf 0.62, [+45/-45/-45/+45/0/-45/-45/+45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.98,
+            "seconds": 0.45,
+            "sims": 0,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% cnt, Vf 0.52, [+45/-45/+45/+45/+45/-45/-45/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.71,
+            "seconds": 0.52,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.7% cnt, Vf 0.45, [+45/-45/0/90/+45/-45/-45/+45/0/+45/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.47,
+            "seconds": 0.85,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.2% gnp, Vf 0.49, [-45/90/90/90/0/-45/+45/0/+45/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.24,
+            "seconds": 0.58,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.3% cnt, Vf 0.62, [+45/-45/-45/+45/0/-45/-45/+45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.98,
+            "seconds": 0.56,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ]
+      },
+      "seconds": 233.9
+    },
+    "2": {
+      "campaign": {
+        "_best_possible": "0.98 wt% cnt, 20 min dispersion",
+        "assistant": {
+          "declared": "1.04 wt% cnt, 21 min dispersion",
+          "excess_filler_pct": 6.1,
+          "failed_specimens": 1,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.14 wt% cnt, 13 min dispersion",
+          "excess_filler_pct": 16.3,
+          "failed_specimens": 1,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 6,
+          "first_confirmed_after": null,
+          "specimens": 20,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 53.1,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.2,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/-45/-45/0/90/0/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.0,
+            "seconds": 5.01,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% cnt, Vf 0.48, [+45/-45/-45/-45/90/0/+45/+45/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 6.16,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.46, [+45/90/-45/-45/-45/90/+45/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.17,
+            "seconds": 6.07,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% gnp, Vf 0.62, [-45/-45/+45/+45/-45/0/+45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.39,
+            "seconds": 5.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/+45/90/0/-45/0/-45/90/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.0,
+            "seconds": 7.93,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% cnt, Vf 0.52, [+45/-45/-45/-45/90/90/+45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.45,
+            "seconds": 7.57,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.47, [-45/90/+45/-45/-45/90/+45/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.27,
+            "seconds": 7.55,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.61, [+45/-45/+45/0/+45/-45/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 7.43,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.4% gnp, Vf 0.45, [+45/-45/+45/-45/90/-45/0/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.6,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% cnt, Vf 0.49, [-45/-45/-45/90/+45/+45/90/0/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.5,
+            "seconds": 5.88,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.51, [-45/90/-45/+45/90/90/+45/0/+45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.46,
+            "seconds": 5.43,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.60, [+45/-45/90/0/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.87,
+            "seconds": 4.92,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/-45/0/90/0/+45/-45/90/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.0,
+            "seconds": 2.67,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% cnt, Vf 0.52, [+45/-45/-45/-45/90/90/+45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.45,
+            "seconds": 2.73,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.5% gnp, Vf 0.48, [+45/90/-45/-45/-45/90/+45/0/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.99,
+            "seconds": 2.31,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.62, [+45/+45/-45/-45/+45/90/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.1,
+            "seconds": 1.9,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.4% gnp, Vf 0.45, [+45/+45/+45/-45/-45/90/0/90/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.0,
+            "seconds": 4.6,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% cnt, Vf 0.50, [-45/-45/+45/+45/90/0/90/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.65,
+            "seconds": 5.37,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std, Vf 0.49, [+45/90/-45/-45/-45/90/+45/0/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.31,
+            "seconds": 4.92,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% gnp, Vf 0.62, [-45/+45/+45/-45/+45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.31,
+            "seconds": 5.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.45, [+45/+45/0/-45/-45/90/-45/0/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.0,
+            "seconds": 3.05,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.1% cnt, Vf 0.50, [-45/-45/+45/+45/90/90/90/0/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.94,
+            "seconds": 3.8,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.84,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.62, [-45/-45/+45/+45/+45/0/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.35,
+            "seconds": 2.8,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-tough + 1.9% gnp, Vf 0.62, [+45/0/0/90/-45/+45/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.33,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-tough, Vf 0.61, [+45/90/-45/0/0/90/-45/+45/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.97,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough, Vf 0.61, [+45/90/90/0/90/90/0/0/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 37.79,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% cnt, Vf 0.55, [+45/0/-45/90/90/+45/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.88,
+            "seconds": 0.38,
+            "sims": 0,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% cnt, Vf 0.53, [+45/-45/-45/+45/90/0/90/0/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.09,
+            "seconds": 0.43,
+            "sims": 0,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.2% cnt, Vf 0.51, [+45/90/-45/0/90/90/+45/-45/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.39,
+            "sims": 0,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/0/-45/90/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 12.01,
+            "seconds": 0.37,
+            "sims": 0,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% cnt, Vf 0.55, [+45/0/-45/90/90/+45/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.88,
+            "seconds": 0.48,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% cnt, Vf 0.53, [+45/-45/-45/+45/90/0/90/0/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.09,
+            "seconds": 0.56,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.51, [+45/90/+45/-45/90/90/+45/-45/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.48,
+            "seconds": 0.56,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/0/-45/90/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 12.01,
+            "seconds": 0.54,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ]
+      },
+      "seconds": 222.0
+    },
+    "3": {
+      "campaign": {
+        "_best_possible": "0.94 wt% cnt, 19 min dispersion",
+        "assistant": {
+          "declared": "1.00 wt% cnt, 11 min dispersion",
+          "excess_filler_pct": 6.4,
+          "failed_specimens": 1,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.03 wt% cnt, 9 min dispersion",
+          "excess_filler_pct": 9.6,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 15,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": "1.00 wt% cnt, 30 min dispersion",
+          "excess_filler_pct": 6.4,
+          "failed_specimens": 6,
+          "first_confirmed_after": 20,
+          "specimens": 20,
+          "truly_meets": true
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.00 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 6.4,
+          "failed_specimens": 0,
+          "first_confirmed_after": 4,
+          "specimens": 4,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.21,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/-45/-45/90/+45/+45/0/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.25,
+            "seconds": 4.77,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/-45/+45/-45/+45/0/90/0/90/90/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 5.1,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.8% gnp, Vf 0.46, [-45/90/90/+45/-45/90/+45/-45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.47,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/-45/0/90/0/90/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.2,
+            "seconds": 5.48,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [-45/+45/+45/+45/90/-45/0/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.25,
+            "seconds": 6.76,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/-45/-45/0/0/90/90/+45/90/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 7.64,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.6% gnp, Vf 0.46, [-45/-45/-45/+45/+45/+45/90/90/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.27,
+            "seconds": 7.74,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.60, [+45/-45/0/0/0/90/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.29,
+            "seconds": 6.95,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.4% gnp, Vf 0.45, [-45/+45/-45/-45/0/+45/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.25,
+            "seconds": 4.98,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% gnp, Vf 0.60, [-45/-45/-45/+45/+45/-45/+45/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.94,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.46, [-45/-45/90/90/90/+45/-45/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.01,
+            "seconds": 4.94,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.60, [+45/-45/0/0/0/90/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.15,
+            "seconds": 5.64,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [-45/+45/+45/+45/-45/0/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.25,
+            "seconds": 2.35,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/-45/-45/+45/0/90/90/0/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 3.08,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std, Vf 0.49, [-45/+45/90/+45/-45/90/90/+45/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.0,
+            "seconds": 3.32,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/0/-45/0/90/0/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.05,
+            "seconds": 2.45,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.6% cnt, Vf 0.49, [-45/+45/-45/0/90/+45/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.1,
+            "seconds": 4.71,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.8% cnt, Vf 0.45, [+45/-45/+45/-45/0/90/+45/0/-45/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 5.1,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.49, [-45/90/90/+45/90/+45/90/0/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.97,
+            "seconds": 6.4,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.61, [+45/90/0/0/90/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.35,
+            "seconds": 5.38,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.62, [-45/+45/-45/+45/+45/0/-45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.81,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/90/-45/0/-45/0/90/90/0/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 3.54,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.67,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.60, [+45/0/0/90/90/0/-45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.09,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough, Vf 0.60, [+45/0/-45/0/-45/90/0/0/+45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 23.2,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-tough + 1.5% gnp, Vf 0.45, [-45/0/-45/0/90/90/0/90/0/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 26.05,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 1.4% cnt, Vf 0.57, [-45/90/+45/0/0/-45/+45/+45/+45/-45/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 19.37,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% gnp, Vf 0.52, [-45/-45/0/+45/-45/+45/-45/+45/+45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.07,
+            "seconds": 0.61,
+            "sims": 0,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% gnp, Vf 0.45, [-45/+45/0/-45/+45/90/90/-45/0/+45/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 0.43,
+            "sims": 0,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% cnt, Vf 0.50, [+45/-45/90/+45/-45/90/0/0/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.09,
+            "seconds": 0.56,
+            "sims": 0,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.2% cnt, Vf 0.60, [+45/-45/0/0/0/90/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.15,
+            "seconds": 0.42,
+            "sims": 0,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% gnp, Vf 0.52, [-45/-45/0/+45/-45/+45/-45/+45/+45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.07,
+            "seconds": 0.81,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% gnp, Vf 0.45, [-45/+45/0/-45/+45/90/90/-45/0/+45/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.23,
+            "seconds": 0.6,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% cnt, Vf 0.50, [+45/-45/90/+45/-45/90/0/0/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.09,
+            "seconds": 0.59,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.2% cnt, Vf 0.60, [+45/-45/0/0/0/90/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.15,
+            "seconds": 0.51,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ]
+      },
+      "seconds": 231.3
+    },
+    "4": {
+      "campaign": {
+        "_best_possible": "1.04 wt% cnt, 18 min dispersion",
+        "assistant": {
+          "declared": "1.03 wt% cnt, 24 min dispersion",
+          "excess_filler_pct": -1.0,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 15,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.08 wt% cnt, 27 min dispersion",
+          "excess_filler_pct": 3.8,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 3,
+          "first_confirmed_after": null,
+          "specimens": 20,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 44.2,
+          "failed_specimens": 0,
+          "first_confirmed_after": 9,
+          "specimens": 9,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.60, [-45/+45/0/90/0/+45/-45/+45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.91,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.21,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.19,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/-45/-45/-45/0/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 5.6,
+            "seconds": 5.14,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.47, [-45/+45/-45/-45/+45/90/+45/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.34,
+            "seconds": 5.57,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% cnt, Vf 0.45, [+45/+45/+45/-45/-45/-45/90/90/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.31,
+            "seconds": 5.79,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.62, [+45/-45/-45/+45/+45/0/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.2,
+            "seconds": 5.22,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.47, [-45/-45/+45/90/0/+45/+45/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.29,
+            "seconds": 6.97,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.8% cnt, Vf 0.46, [-45/-45/-45/+45/+45/+45/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.02,
+            "seconds": 8.09,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% gnp, Vf 0.45, [+45/+45/+45/0/-45/-45/90/0/0/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.31,
+            "seconds": 7.42,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.7% gnp, Vf 0.62, [+45/-45/+45/90/-45/+45/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.13,
+            "seconds": 7.88,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.58, [+45/-45/-45/+45/90/-45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.92,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% gnp, Vf 0.49, [-45/-45/90/+45/+45/90/90/90/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.41,
+            "seconds": 5.49,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.47, [+45/-45/90/-45/-45/90/90/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.27,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.62, [-45/90/0/+45/90/0/0/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.46,
+            "seconds": 5.17,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/-45/-45/+45/-45/+45/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 5.6,
+            "seconds": 2.48,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.49, [-45/-45/-45/+45/90/0/90/+45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.25,
+            "seconds": 2.27,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% cnt, Vf 0.45, [+45/+45/+45/-45/0/0/90/-45/-45/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.31,
+            "seconds": 2.66,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.63, [+45/-45/+45/+45/0/90/-45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.62,
+            "seconds": 2.01,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.49, [-45/+45/+45/90/0/90/-45/+45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.27,
+            "seconds": 5.39,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% cnt, Vf 0.49, [-45/-45/+45/+45/90/0/-45/+45/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.35,
+            "seconds": 5.67,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.45, [+45/+45/+45/90/-45/0/90/-45/-45/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.31,
+            "seconds": 5.82,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.63, [-45/+45/90/+45/+45/-45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.77,
+            "seconds": 5.55,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.8% cnt, Vf 0.45, [-45/+45/-45/90/+45/+45/0/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 5.6,
+            "seconds": 3.21,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.0% cnt, Vf 0.49, [-45/+45/90/-45/-45/90/+45/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.25,
+            "seconds": 2.94,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% gnp, Vf 0.45, [+45/+45/+45/-45/-45/-45/0/90/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.31,
+            "seconds": 2.88,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.6% gnp, Vf 0.63, [+45/+45/-45/+45/-45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.63,
+            "seconds": 3.19,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.64, [+45/0/90/+45/-45/0/0/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.1,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std, Vf 0.56, [-45/90/0/90/90/+45/0/0/0/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 16.24,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-hs/epoxy-tough + 0.2% cnt, Vf 0.64, [+45/0/0/0/90/0/90/90/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 27.66,
+            "seconds": 0.1,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-tough + 0.3% gnp, Vf 0.54, [+45/90/0/0/0/90/+45/90/-45/90/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 15.27,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.09,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.8% gnp, Vf 0.62, [+45/-45/-45/90/0/+45/0/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.58,
+            "seconds": 0.49,
+            "sims": 0,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 3.0% gnp, Vf 0.56, [-45/-45/90/0/+45/90/0/90/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.59,
+            "seconds": 0.61,
+            "sims": 0,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.3% gnp, Vf 0.53, [+45/-45/0/90/-45/0/90/+45/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.19,
+            "seconds": 0.42,
+            "sims": 0,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.62, [+45/0/0/0/90/-45/90/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.54,
+            "seconds": 0.5,
+            "sims": 0,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.8% gnp, Vf 0.62, [+45/-45/-45/90/0/+45/0/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.58,
+            "seconds": 0.56,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 3.0% gnp, Vf 0.56, [-45/-45/90/0/+45/90/0/90/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.59,
+            "seconds": 0.61,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.3% gnp, Vf 0.53, [+45/-45/0/90/-45/0/90/+45/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.19,
+            "seconds": 0.62,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.62, [+45/0/0/0/90/-45/90/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.54,
+            "seconds": 0.79,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ]
+      },
+      "seconds": 233.6
+    },
+    "5": {
+      "campaign": {
+        "_best_possible": "0.98 wt% cnt, 21 min dispersion",
+        "assistant": {
+          "declared": "1.16 wt% cnt, 14 min dispersion",
+          "excess_filler_pct": 18.4,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.10 wt% cnt, 8 min dispersion",
+          "excess_filler_pct": 12.2,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 18,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": "1.00 wt% cnt, 30 min dispersion",
+          "excess_filler_pct": 2.0,
+          "failed_specimens": 3,
+          "first_confirmed_after": 20,
+          "specimens": 20,
+          "truly_meets": true
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 53.1,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.21,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.23,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.17,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.19,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.57, [+45/-45/-45/-45/+45/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.89,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/-45/-45/90/0/0/+45/90/90/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 5.42,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.45, [+45/+45/+45/-45/-45/-45/90/0/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 5.7,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% gnp, Vf 0.62, [+45/-45/-45/+45/0/90/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.13,
+            "seconds": 5.93,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.5% cnt, Vf 0.58, [-45/+45/-45/-45/+45/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.25,
+            "seconds": 7.07,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/-45/-45/90/-45/0/90/90/0/+45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 7.57,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% cnt, Vf 0.45, [+45/+45/+45/+45/-45/90/0/-45/0/90/-45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 7.54,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.62, [-45/+45/0/+45/-45/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.25,
+            "seconds": 7.08,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.5% cnt, Vf 0.46, [-45/+45/-45/+45/-45/+45/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.2,
+            "seconds": 5.42,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/+45/+45/-45/-45/90/-45/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 5.26,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.45, [+45/+45/0/90/-45/0/90/0/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 6.27,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.61, [-45/-45/+45/-45/+45/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.89,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.4% cnt, Vf 0.62, [+45/-45/-45/-45/0/90/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.76,
+            "seconds": 2.62,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/-45/+45/-45/0/0/90/90/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 3.12,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.1% gnp, Vf 0.45, [+45/+45/+45/-45/0/90/0/90/-45/-45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 3.26,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.61, [+45/+45/-45/-45/+45/0/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.81,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.5% cnt, Vf 0.45, [+45/90/-45/-45/0/0/+45/90/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 16.44,
+            "seconds": 5.84,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.7% cnt, Vf 0.45, [+45/+45/-45/-45/90/0/90/-45/0/+45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 5.57,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% gnp, Vf 0.45, [+45/+45/+45/-45/90/0/-45/0/0/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 4.93,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.62, [+45/-45/+45/+45/-45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.23,
+            "seconds": 5.02,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/+45/-45/-45/90/0/90/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 16.44,
+            "seconds": 3.83,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/+45/+45/-45/-45/90/-45/0/0/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 3.2,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.0% gnp, Vf 0.45, [+45/+45/+45/-45/-45/0/0/0/90/90/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 3.35,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% gnp, Vf 0.61, [+45/-45/+45/-45/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 3.23,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.60, [-45/+45/90/+45/-45/90/-45/-45/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 34.4,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.60, [-45/+45/90/+45/-45/90/-45/-45/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 15.0,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.4% gnp, Vf 0.64, [-45/0/0/0/0/90/0/0/0/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 36.45,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.4% gnp, Vf 0.64, [-45/0/0/0/0/90/0/0/0/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 16.83,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough, Vf 0.64, [+45/90/90/-45/0/0/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 14.17,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.48, [+45/+45/-45/+45/-45/+45/90/-45/-45/0]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.41,
+            "sims": 0,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.45, [-45/+45/90/+45/-45/+45/90/-45/+45/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 0.46,
+            "sims": 0,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.45, [-45/90/0/0/90/90/90/0/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 0.45,
+            "sims": 0,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% cnt, Vf 0.65, [+45/-45/+45/-45/90/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.31,
+            "seconds": 0.61,
+            "sims": 0,
+            "spec": "optical-bench-plate"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.5% cnt, Vf 0.48, [+45/+45/-45/+45/-45/+45/90/-45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 7.09,
+            "seconds": 0.67,
+            "sims": 40,
+            "spec": "wing-skin-bay"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% cnt, Vf 0.45, [-45/+45/90/+45/-45/+45/90/-45/+45/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.69,
+            "seconds": 0.66,
+            "sims": 40,
+            "spec": "access-panel-emi"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.45, [-45/90/0/0/90/90/90/0/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 8.67,
+            "seconds": 0.64,
+            "sims": 40,
+            "spec": "radome-sidewall"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% cnt, Vf 0.65, [+45/-45/+45/-45/90/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.31,
+            "seconds": 0.72,
+            "sims": 40,
+            "spec": "optical-bench-plate"
+          }
+        ]
+      },
+      "seconds": 239.3
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "simulator_ms_per_design": 3.086,
+  "surrogates": {
+    "closed-form-buckling": {
+      "buckling_error_pct": 4.11,
+      "unconservative_share": 0.454
+    },
+    "deep-ensemble": {
+      "buckling_error_pct": 1.524,
+      "coverage_90": 0.953,
+      "fpf_error_pct": 3.444,
+      "microseconds_per_design": 7.74,
+      "r2": {
+        "Ex_gpa": 1.0,
+        "buckling_factor": 0.999,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.991,
+        "k_x": 1.0,
+        "log10_sigma_z": 1.0
+      }
+    },
+    "deep-ensemble-raw-features": {
+      "buckling_error_pct": 4.558,
+      "coverage_90": 0.926,
+      "fpf_error_pct": 5.384,
+      "microseconds_per_design": 7.16,
+      "r2": {
+        "Ex_gpa": 0.999,
+        "buckling_factor": 0.996,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.97,
+        "k_x": 0.999,
+        "log10_sigma_z": 0.939
+      }
+    },
+    "gaussian-process-500": {
+      "buckling_error_pct": 2.852,
+      "coverage_90": 0.914,
+      "fpf_error_pct": 13.0,
+      "microseconds_per_design": 162.18,
+      "r2": {
+        "Ex_gpa": 0.999,
+        "buckling_factor": 0.998,
+        "cte_x_ppm": 0.999,
+        "cte_y_ppm": 0.999,
+        "fpf_factor": 0.878,
+        "k_x": 1.0,
+        "log10_sigma_z": 0.998
+      }
+    },
+    "single-mlp": {
+      "buckling_error_pct": 2.336,
+      "fpf_error_pct": 3.934,
+      "microseconds_per_design": 2.4,
+      "r2": {
+        "Ex_gpa": 1.0,
+        "buckling_factor": 0.999,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.989,
+        "k_x": 1.0,
+        "log10_sigma_z": 0.999
+      }
+    }
+  },
+  "world": "dev"
+}

@@ -1,0 +1,12 @@
+# Laminate design rules every proposed design must satisfy (code enforces and repairs them).
+version: 2026-11-28.1
+half_plies: {min: 4, max: 12}       # symmetric laminate: total plies = 2 x half plies
+angles: [0, 45, -45, 90]
+balanced: true                       # as many +45 as -45
+min_share_per_direction: 0.10        # the 10% rule: each of 0, +-45, 90 at least 10% of plies
+max_consecutive_same_angle: 4
+outer_ply_angles: [45, -45]          # damage tolerance: +-45 on the outside
+ranges:
+  Vf: [0.45, 0.65]
+  filler_wt: [0.0, 3.0]
+  interface: [0.6, 1.0]

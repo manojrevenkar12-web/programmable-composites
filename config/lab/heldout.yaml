@@ -1,0 +1,20 @@
+# Held-out lab worlds: different resin lot behaviour and fault mix. Written before the dev results
+# were studied; run once (reports/heldout.lock).
+name: heldout
+inherits: world
+seeds: [101, 102, 103, 104, 105]
+formulation:
+  sim_to_lab_offset: -0.5
+  threshold_shift: {cnt: 2.0, gnp: 0.7}
+  ilss_agglomeration: {cnt: 2.8, gnp: 1.3}
+  viscosity: {cnt: 1.05, gnp: 0.45}
+data:
+  fault_rates:
+    unit_slip: 0.018
+    swapped_columns: 0.010
+    expired_calibration: 0.020
+    unknown_batch: 0.012
+    duplicate_id: 0.010
+    extra_digit: 0.014
+    wrong_standard: 0.010
+  drift: {machine: UTM-01, day_fraction: 0.15, bias: -0.06}
