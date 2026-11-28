@@ -87,6 +87,8 @@ Computing the physics features (micromechanics, lamination parameters, hand form
 | Schema only (plain import) | 0.0% | 0.00% | drift 0/83, duplicate id 0/37, expired calibration 0/63, extra digit 0/43, swapped columns 0/9, unit slip 0/13, unknown batch 0/47, wrong standard 0/22 |
 | Physical ranges | 16.1% | 0.00% | drift 0/83, duplicate id 0/37, expired calibration 0/63, extra digit 29/43, swapped columns 9/9, unit slip 13/13, unknown batch 0/47, wrong standard 0/22 |
 | **Contracts + lineage + calibration + control charts** | 98.1% | 0.00% | drift 83/83, duplicate id 37/37, expired calibration 63/63, extra digit 37/43, swapped columns 9/9, unit slip 13/13, unknown batch 47/47, wrong standard 22/22 |
+
+**Held-out** (run once, locked; new requirement sets and lab worlds): the platform met 75% of requests with 0% false claims, while trusting the surrogate unchecked gave 35% false claims. It did **worse** than the same platform without inverse-model seeding (90%) and than the plain verified surrogate search (85%): on two new kinds of request the inverse model's proposals were poor and pulled the search into the wrong region (docs/adr/0005). The lab assistant proved a formulation in 100% of campaigns with 18.5% extra filler (one-factor-at-a-time: 36.8%; without the physics prior: 17.3%, but only 80% proven). The pipeline caught 98.4% of faulty records. Full tables: [reports/RESULTS.md](reports/RESULTS.md).
 <!-- lab:end -->
 
 ![Inverse design: requests met and false claims per method](docs/charts/inverse-design.svg)
@@ -111,8 +113,10 @@ Computing the physics features (micromechanics, lamination parameters, hand form
   more, but its training campaign also costs more. `SKILLS.md` shows where a real solver plugs in.
 - **The panel model is a flat, simply supported plate under in-plane loads.** It does not model
   curvature, cut-outs, post-buckling, impact or fatigue. Laminate strength is first-ply failure.
-- **The inverse model alone rarely meets all requirements** (see the table). It is useful as a seed
-  for the search, which is how the platform uses it.
+- **The inverse model is the weakest part.** Alone, it rarely meets every requirement. As a seed for
+  the search, it helped on the dev seeds but hurt on the held-out sets: the platform met 75% of held-out
+  requests, against 90% without seeding (docs/adr/0005). It never caused a false claim, because every
+  claim is simulated.
 - **The lab assistant's world has three variables.** Real formulation work has more (cure cycle,
   resin batch, functionalisation), and the GP models would need more data per variable.
 

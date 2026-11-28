@@ -31,7 +31,9 @@ export function SigmaChart({ lab }: { lab: LabSnapshot }) {
       ) : (
         <text key={i} x={sx(m.filler_wt)} y={H - mb - 6} textAnchor="middle" fontSize="12" fill="var(--color-fail)" aria-label="could not be infused">×</text>
       ))}
-      <text x={ml} y={H - 6} fontSize="10" className="fill-pencil font-mono">log10 S/m · dashed: micromechanics prediction · ×: resin too viscous to infuse</text>
+      <circle cx={ml + 4} cy={mt + 4} r="4" fill={FILL.cnt} /><text x={ml + 12} y={mt + 8} fontSize="10" className="fill-graphite font-mono">CNT</text>
+      <circle cx={ml + 52} cy={mt + 4} r="4" fill={FILL.gnp} /><text x={ml + 60} y={mt + 8} fontSize="10" className="fill-graphite font-mono">GNP</text>
+      <text x={ml} y={H - 6} fontSize="10" className="fill-pencil font-mono">log10 S/m · dotted: micromechanics prediction · ×: resin too viscous to infuse</text>
     </svg>
   );
 }

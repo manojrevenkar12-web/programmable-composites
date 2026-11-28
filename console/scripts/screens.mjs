@@ -29,7 +29,7 @@ for (const [name, hash, wait] of [
   ["lab", "lab", "Lab assistant"],
   ["data", "data", "Test data"],
   ["evidence", "results", "Evidence"],
-]) {{
+]) {
   await page.goto(`http://localhost:${port}/#/${hash}`);
   await page.getByRole("heading", { level: 1, name: wait }).waitFor();
   await page.waitForTimeout(600);

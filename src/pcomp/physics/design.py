@@ -35,7 +35,12 @@ class Design:
 
     def label(self) -> str:
         stack = "/".join(f"{a:+d}" if a in (45, -45) else str(a) for a in self.half_layup)
-        filler = "" if self.filler == "none" else f" + {self.filler_wt:.1f}% {self.filler}"
+        if self.filler == "none":
+            filler = ""
+        elif self.filler_wt < 0.05:
+            filler = f" + trace {self.filler} (<0.05%)"
+        else:
+            filler = f" + {self.filler_wt:.1f}% {self.filler}"
         return f"{self.fibre}/{self.matrix}{filler}, Vf {self.Vf:.2f}, [{stack}]s"
 
 

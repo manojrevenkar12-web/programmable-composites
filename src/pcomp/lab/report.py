@@ -131,10 +131,18 @@ def block(dev: dict[str, Any], heldout: dict[str, Any] | None) -> str:
         hd, hc, hq = heldout["design"], heldout["campaign"], heldout["data"]
         parts += ["", f"**Held-out** (run once, locked; new requirement sets and lab worlds): the platform met "
                   f"{_f(hd['platform']['success_pct'], '{:.0f}')}% of requests with "
-                  f"{_f(hd['platform']['false_claim_pct'], '{:.0f}')}% false claims (surrogate trusted: "
-                  f"{_f(hd['surrogate-trusted']['false_claim_pct'], '{:.0f}')}%); the assistant needed "
+                  f"{_f(hd['platform']['false_claim_pct'], '{:.0f}')}% false claims, while trusting the surrogate "
+                  f"unchecked gave {_f(hd['surrogate-trusted']['false_claim_pct'], '{:.0f}')}% false claims. "
+                  f"It did **worse** than the same platform without inverse-model seeding "
+                  f"({_f(hd['platform-no-inverse']['success_pct'], '{:.0f}')}%) and than the plain verified "
+                  f"surrogate search ({_f(hd['surrogate-verified']['success_pct'], '{:.0f}')}%): on two new kinds "
+                  "of request the inverse model's proposals were poor and pulled the search into the wrong region "
+                  "(docs/adr/0005). The lab assistant proved a formulation in "
+                  f"{_f(hc['assistant']['proven_pct'], '{:.0f}')}% of campaigns with "
                   f"{_f(hc['assistant']['excess_filler_pct'], '{:.1f}')}% extra filler (one-factor-at-a-time: "
-                  f"{_f(hc['one-factor-at-a-time']['excess_filler_pct'], '{:.1f}')}%); the pipeline caught "
+                  f"{_f(hc['one-factor-at-a-time']['excess_filler_pct'], '{:.1f}')}%; without the physics prior: "
+                  f"{_f(hc['bayesian-no-physics']['excess_filler_pct'], '{:.1f}')}%, but only "
+                  f"{_f(hc['bayesian-no-physics']['proven_pct'], '{:.0f}')}% proven). The pipeline caught "
                   f"{_f(hq['platform']['recall_pct'])}% of faulty records. Full tables: "
                   "[reports/RESULTS.md](reports/RESULTS.md)."]
     parts.append(END)

@@ -101,6 +101,9 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     results = json.loads((ROOT / "reports" / "dev.json").read_text(encoding="utf-8"))
     results.pop("per_seed", None)
+    heldout_path = ROOT / "reports" / "heldout.json"
+    if heldout_path.exists():
+        results["heldout_design"] = json.loads(heldout_path.read_text(encoding="utf-8"))["design"]
     snap = {"design.json": design_snapshot(results["design"]), "lab.json": lab_snapshot(), "data.json": data_snapshot(),
             "results.json": results}
     for name, data in snap.items():

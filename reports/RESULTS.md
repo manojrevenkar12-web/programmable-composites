@@ -54,3 +54,60 @@ Computing the physics features (micromechanics, lamination parameters, hand form
 | Schema only (plain import) | 0.0% | 0.00% | drift 0/83, duplicate id 0/37, expired calibration 0/63, extra digit 0/43, swapped columns 0/9, unit slip 0/13, unknown batch 0/47, wrong standard 0/22 |
 | Physical ranges | 16.1% | 0.00% | drift 0/83, duplicate id 0/37, expired calibration 0/63, extra digit 29/43, swapped columns 9/9, unit slip 13/13, unknown batch 0/47, wrong standard 0/22 |
 | **Contracts + lineage + calibration + control charts** | 98.1% | 0.00% | drift 83/83, duplicate id 37/37, expired calibration 63/63, extra digit 37/43, swapped columns 9/9, unit slip 13/13, unknown batch 47/47, wrong standard 22/22 |
+
+## Held-out (run once, locked)
+
+- sha256 b3bb2e06c72f5e4fd06ef881745d9302f45519a6518679aa2e63408f04971280
+- commit 95c68582ecd4d352d7b01149d3f809e5919d62f5
+- run 2026-11-28
+
+- **Surrogate:** the deep ensemble predicts plate buckling within 1.5% and first-ply failure within 3.4% (median) at 5x the speed of the Ritz solver here; its 90% intervals hold for 95% of test outputs. The closed-form hand formula is unconservative for 46% of the same designs, because it ignores bending-twisting coupling and shear.
+- **Inverse design:** with 40 simulations per request the platform met 75% of requests, 5.9% above the lightest design anyone found. On the same budget, simulator-only search met 50% and random search 50%. Trusting the surrogate without a check gave 35% false claims; every platform claim was simulated first, so it gave none.
+- **Lab assistant:** proved a conductive formulation in 100% of campaigns, with 18.5% more filler than the lightest possible, against 36.8% for one-factor-at-a-time and 17.3% for the same optimiser without the physics prior.
+- **Test data:** the contract pipeline caught 98.4% of faulty records (ranges alone: 12.4%) and quarantined 0.00% of clean ones.
+
+### Surrogates
+
+| Model | Buckling load error (median) | First-ply-failure error (median) | 90% interval holds | Model time per design |
+|---|---:|---:|---:|---:|
+| **Deep ensemble, physics features** | 1.5% | 3.4% | 95% | 8 µs |
+| Deep ensemble, raw ply slots | 4.5% | 5.3% | 92% | 8 µs |
+| Single MLP | 2.3% | 3.7% | – | 3 µs |
+| Gaussian process (500 points) | 2.9% | 13.4% | 91% | 169 µs |
+| Closed-form hand formula | 4.3% (unconservative for 46% of designs) | – | – | – |
+| Ritz plate simulation (the reference) | 0% | 0% | – | 2,795 µs |
+
+Computing the physics features (micromechanics, lamination parameters, hand formula) adds 608 µs per design.
+
+### Inverse design
+
+| Method | Requests met | False claims | Mass above best known | Simulations per request |
+|---|---:|---:|---:|---:|
+| random-search | 50% | 0% | 16.0% | 40 |
+| simulator-ga | 50% | 0% | 13.4% | 40 |
+| surrogate-trusted | 45% | 35% | 2.6% | 0 |
+| surrogate-verified | 85% | 0% | 3.1% | 40 |
+| inverse-model | 50% | 0% | 22.7% | 40 |
+| **platform** | 75% | 0% | 5.9% | 40 |
+| platform-pessimistic | 80% | 0% | 8.2% | 40 |
+| platform-explore | 80% | 0% | 5.1% | 40 |
+| platform-raw-features | 65% | 0% | 9.6% | 40 |
+| platform-no-retrain | 70% | 0% | 5.7% | 40 |
+| platform-no-inverse | 90% | 0% | 0.2% | 40 |
+
+### Formulation campaign
+
+| Strategy | Formulation proven | Proven but truly fails | Filler above the lightest possible | Specimens used | Specimens that could not be infused |
+|---|---:|---:|---:|---:|---:|
+| one-factor-at-a-time | 100% | 0% | 36.8% | 5.0 | 0.0 |
+| full-factorial | 40% | 0% | 183.4% | 19.6 | 6.0 |
+| bayesian-no-physics | 80% | 0% | 17.3% | 21.0 | 1.0 |
+| **assistant** | 100% | 0% | 18.5% | 19.8 | 1.8 |
+
+### Test-data pipeline
+
+| Validation | Faulty records caught | Clean records wrongly quarantined | Caught by fault type |
+|---|---:|---:|---|
+| Schema only (plain import) | 0.0% | 0.00% | drift 0/80, duplicate id 0/62, expired calibration 0/106, extra digit 0/59, swapped columns 0/12, unit slip 0/17, unknown batch 0/50, wrong standard 0/48 |
+| Physical ranges | 12.4% | 0.00% | drift 0/80, duplicate id 0/62, expired calibration 0/106, extra digit 25/59, swapped columns 12/12, unit slip 17/17, unknown batch 0/50, wrong standard 0/48 |
+| **Contracts + lineage + calibration + control charts** | 98.4% | 0.00% | drift 80/80, duplicate id 62/62, expired calibration 106/106, extra digit 52/59, swapped columns 12/12, unit slip 17/17, unknown batch 50/50, wrong standard 48/48 |

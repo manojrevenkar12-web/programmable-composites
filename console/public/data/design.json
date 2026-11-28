@@ -1,0 +1,396 @@
+{
+ "methods": {
+  "inverse-model": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 11.91,
+   "requests": 20,
+   "seconds_per_request": 0.17,
+   "simulations_per_request": 40.0,
+   "success_pct": 5.0
+  },
+  "platform": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 3.245,
+   "requests": 20,
+   "seconds_per_request": 5.455,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  },
+  "platform-explore": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 3.395,
+   "requests": 20,
+   "seconds_per_request": 7.522,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  },
+  "platform-no-inverse": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 4.196,
+   "requests": 20,
+   "seconds_per_request": 5.339,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  },
+  "platform-no-retrain": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 3.541,
+   "requests": 20,
+   "seconds_per_request": 2.606,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  },
+  "platform-pessimistic": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 5.376,
+   "requests": 20,
+   "seconds_per_request": 5.327,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  },
+  "platform-raw-features": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 4.629,
+   "requests": 20,
+   "seconds_per_request": 3.313,
+   "simulations_per_request": 40.0,
+   "success_pct": 85.0
+  },
+  "random-search": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 20.156,
+   "requests": 20,
+   "seconds_per_request": 0.117,
+   "simulations_per_request": 40.0,
+   "success_pct": 50.0
+  },
+  "simulator-ga": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 20.361,
+   "requests": 20,
+   "seconds_per_request": 0.12,
+   "simulations_per_request": 40.0,
+   "success_pct": 40.0
+  },
+  "surrogate-trusted": {
+   "false_claim_pct": 10.0,
+   "mean_mass_gap_pct": 7.861,
+   "requests": 20,
+   "seconds_per_request": 0.466,
+   "simulations_per_request": 0.0,
+   "success_pct": 90.0
+  },
+  "surrogate-verified": {
+   "false_claim_pct": 0.0,
+   "mean_mass_gap_pct": 7.603,
+   "requests": 20,
+   "seconds_per_request": 0.621,
+   "simulations_per_request": 40.0,
+   "success_pct": 100.0
+  }
+ },
+ "specs": [
+  {
+   "minimise": "areal_mass",
+   "name": "wing-skin-bay",
+   "note": "Upper-skin bay in a lightning-strike zone 2; light, stiff, conductive enough to spread current.",
+   "panel": {
+    "Nx": -55,
+    "Nxy": 12,
+    "Ny": -8,
+    "a": 450,
+    "b": 220
+   },
+   "require": {
+    "buckling_factor": {
+     "max": null,
+     "min": 1.0
+    },
+    "cte_x_ppm": {
+     "max": 3.0,
+     "min": -1.0
+    },
+    "fpf_factor": {
+     "max": null,
+     "min": 1.5
+    },
+    "log10_sigma_z": {
+     "max": null,
+     "min": 0.0
+    }
+   },
+   "result": {
+    "design": {
+     "Vf": 0.45,
+     "fibre": "carbon-im",
+     "filler": "cnt",
+     "filler_wt": 0.329,
+     "half_layup": [
+      45,
+      45,
+      45,
+      -45,
+      -45,
+      0,
+      -45,
+      90,
+      0,
+      0,
+      90
+     ],
+     "interface": 0.6535,
+     "label": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.45, [+45/+45/+45/-45/-45/0/-45/90/0/0/90]s",
+     "matrix": "epoxy-std",
+     "plies": 22
+    },
+    "margins": {
+     "buckling_factor": 0.2189,
+     "cte_x_ppm": 0.5449,
+     "fpf_factor": 22.8478,
+     "log10_sigma_z": 0.0615
+    },
+    "met": true,
+    "seconds": 4.9,
+    "simulations": 40,
+    "verified_performance": {
+     "Ex_gpa": 48.98307,
+     "Ey_gpa": 39.491291,
+     "areal_mass": 4.01775,
+     "buckling_factor": 1.218864,
+     "cost_index": 5.537795,
+     "cte_x_ppm": 2.455134,
+     "cte_y_ppm": 4.086351,
+     "fpf_factor": 24.347766,
+     "k_x": 1.527659,
+     "log10_sigma_z": 0.061538,
+     "thickness_mm": 2.75
+    }
+   }
+  },
+  {
+   "minimise": "areal_mass",
+   "name": "access-panel-emi",
+   "note": "Avionics-bay access panel that must shield; shear from fuselage bending.",
+   "panel": {
+    "Nx": -25,
+    "Nxy": 22,
+    "Ny": -25,
+    "a": 320,
+    "b": 280
+   },
+   "require": {
+    "buckling_factor": {
+     "max": null,
+     "min": 1.0
+    },
+    "fpf_factor": {
+     "max": null,
+     "min": 1.5
+    },
+    "log10_sigma_z": {
+     "max": null,
+     "min": 1.3
+    }
+   },
+   "result": {
+    "design": {
+     "Vf": 0.45,
+     "fibre": "carbon-im",
+     "filler": "cnt",
+     "filler_wt": 0.61,
+     "half_layup": [
+      45,
+      -45,
+      45,
+      0,
+      -45,
+      0,
+      -45,
+      0,
+      45,
+      90,
+      90,
+      0
+     ],
+     "interface": 0.9062,
+     "label": "carbon-im/epoxy-std + 0.6% cnt, Vf 0.45, [+45/-45/+45/0/-45/0/-45/0/+45/90/90/0]s",
+     "matrix": "epoxy-std",
+     "plies": 24
+    },
+    "margins": {
+     "buckling_factor": 0.1002,
+     "fpf_factor": 27.7165,
+     "log10_sigma_z": 0.0245
+    },
+    "met": true,
+    "seconds": 5.1,
+    "simulations": 40,
+    "verified_performance": {
+     "Ex_gpa": 55.731725,
+     "Ey_gpa": 37.951766,
+     "areal_mass": 4.383,
+     "buckling_factor": 1.100246,
+     "cost_index": 6.278319,
+     "cte_x_ppm": 2.115635,
+     "cte_y_ppm": 5.103178,
+     "fpf_factor": 29.216456,
+     "k_x": 1.614075,
+     "log10_sigma_z": 1.324544,
+     "thickness_mm": 3.0
+    }
+   }
+  },
+  {
+   "minimise": "areal_mass",
+   "name": "radome-sidewall",
+   "note": "Radar-transparent sidewall; the laminate must stay electrically insulating.",
+   "panel": {
+    "Nx": -18,
+    "Nxy": 6,
+    "Ny": -6,
+    "a": 360,
+    "b": 240
+   },
+   "require": {
+    "buckling_factor": {
+     "max": null,
+     "min": 1.0
+    },
+    "fpf_factor": {
+     "max": null,
+     "min": 1.5
+    },
+    "log10_sigma_z": {
+     "max": -6.0,
+     "min": null
+    }
+   },
+   "result": {
+    "design": {
+     "Vf": 0.45,
+     "fibre": "glass-e",
+     "filler": "gnp",
+     "filler_wt": 0.023,
+     "half_layup": [
+      45,
+      45,
+      45,
+      -45,
+      -45,
+      0,
+      90,
+      -45,
+      0,
+      0,
+      90,
+      0
+     ],
+     "interface": 0.899,
+     "label": "glass-e/epoxy-std + trace gnp (<0.05%), Vf 0.45, [+45/+45/+45/-45/-45/0/90/-45/0/0/90/0]s",
+     "matrix": "epoxy-std",
+     "plies": 24
+    },
+    "margins": {
+     "buckling_factor": 0.1403,
+     "fpf_factor": 43.6462,
+     "log10_sigma_z": 6.0
+    },
+    "met": true,
+    "seconds": 5.2,
+    "simulations": 40,
+    "verified_performance": {
+     "Ex_gpa": 19.225226,
+     "Ey_gpa": 15.469487,
+     "areal_mass": 5.409,
+     "buckling_factor": 1.14031,
+     "cost_index": 3.713376,
+     "cte_x_ppm": 13.612416,
+     "cte_y_ppm": 19.600096,
+     "fpf_factor": 45.146197,
+     "k_x": 0.541048,
+     "log10_sigma_z": -12.0,
+     "thickness_mm": 3.0
+    }
+   }
+  },
+  {
+   "minimise": "areal_mass",
+   "name": "optical-bench-plate",
+   "note": "Instrument plate for a satellite; low expansion in both directions and heat spreading.",
+   "panel": {
+    "Nx": -12,
+    "Nxy": 0,
+    "Ny": -12,
+    "a": 300,
+    "b": 300
+   },
+   "require": {
+    "buckling_factor": {
+     "max": null,
+     "min": 1.0
+    },
+    "cte_x_ppm": {
+     "max": 2.6,
+     "min": 0.0
+    },
+    "cte_y_ppm": {
+     "max": 2.6,
+     "min": 0.0
+    },
+    "fpf_factor": {
+     "max": null,
+     "min": 1.5
+    },
+    "k_x": {
+     "max": null,
+     "min": 2.0
+    }
+   },
+   "result": {
+    "design": {
+     "Vf": 0.6129,
+     "fibre": "carbon-im",
+     "filler": "gnp",
+     "filler_wt": 2.941,
+     "half_layup": [
+      45,
+      45,
+      -45,
+      -45,
+      0,
+      90,
+      45,
+      -45
+     ],
+     "interface": 0.9373,
+     "label": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.61, [+45/+45/-45/-45/0/90/+45/-45]s",
+     "matrix": "epoxy-std",
+     "plies": 16
+    },
+    "margins": {
+     "buckling_factor": 0.0269,
+     "cte_x_ppm": 0.1246,
+     "cte_y_ppm": 0.1246,
+     "fpf_factor": 186.7558,
+     "k_x": 0.0003
+    },
+    "met": true,
+    "seconds": 5.8,
+    "simulations": 40,
+    "verified_performance": {
+     "Ex_gpa": 45.786329,
+     "Ey_gpa": 45.786329,
+     "areal_mass": 3.110964,
+     "buckling_factor": 1.02687,
+     "cost_index": 4.870666,
+     "cte_x_ppm": 2.475367,
+     "cte_y_ppm": 2.475367,
+     "fpf_factor": 188.255815,
+     "k_x": 2.000336,
+     "log10_sigma_z": 2.252301,
+     "thickness_mm": 2.0
+    }
+   }
+  }
+ ]
+}

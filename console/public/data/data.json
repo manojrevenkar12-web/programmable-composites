@@ -1,0 +1,747 @@
+{
+ "accepted": 875,
+ "flagged": 1,
+ "items": [
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "out_of_range:strength_mpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R00063",
+   "specimen_id": "PC26-B027-S002",
+   "status": "quarantined",
+   "test_date": "2026-09-03",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 624.4138,
+    "strength_mpa": 46.6376
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00075",
+   "specimen_id": "PC26-B007-S005",
+   "status": "quarantined",
+   "test_date": "2026-09-03",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 18.9712,
+    "strength_mpa": 418.9872
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00079",
+   "specimen_id": "PC26-B013-S005",
+   "status": "quarantined",
+   "test_date": "2026-09-03",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 54.3206,
+    "strength_mpa": 692.4676
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00265",
+   "specimen_id": "PC26-B017-S005",
+   "status": "quarantined",
+   "test_date": "2026-09-10",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 15.0223,
+    "strength_mpa": 338.3288
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00321",
+   "specimen_id": "PC26-B914-S004",
+   "status": "quarantined",
+   "test_date": "2026-09-12",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 2.3113
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00356",
+   "specimen_id": "PC26-B002-S007",
+   "status": "quarantined",
+   "test_date": "2026-09-13",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": -12.1088
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00362",
+   "specimen_id": "PC26-B927-S009",
+   "status": "quarantined",
+   "test_date": "2026-09-13",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 54.1438
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "out_of_range:ilss_mpa"
+   ],
+   "record_id": "R00375",
+   "specimen_id": "PC26-B019-S013",
+   "status": "quarantined",
+   "test_date": "2026-09-14",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 620.93
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00409",
+   "specimen_id": "PC26-B913-S017",
+   "status": "quarantined",
+   "test_date": "2026-09-15",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 48.7858,
+    "strength_mpa": 657.3678
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00458",
+   "specimen_id": "PC26-B019-S003",
+   "status": "quarantined",
+   "test_date": "2026-09-17",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": -0.4543
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "wrong_standard"
+   ],
+   "record_id": "R00485",
+   "specimen_id": "PC26-B011-S011",
+   "status": "quarantined",
+   "test_date": "2026-09-18",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 19.8075
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "out_of_range:strength_mpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R00490",
+   "specimen_id": "PC26-B023-S007",
+   "status": "quarantined",
+   "test_date": "2026-09-18",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 342.1967,
+    "strength_mpa": 30.5142
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R00538",
+   "specimen_id": "PC26-B002-S017",
+   "status": "quarantined",
+   "test_date": "2026-09-20",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 688.783,
+    "strength_mpa": 824.2721
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00575",
+   "specimen_id": "PC26-B926-S009",
+   "status": "quarantined",
+   "test_date": "2026-09-21",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 43.1378,
+    "strength_mpa": 517.2652
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00594",
+   "specimen_id": "PC26-B011-S017",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 22.7819,
+    "strength_mpa": 510.4877
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "out_of_range:cte_ppm"
+   ],
+   "record_id": "R00604",
+   "specimen_id": "PC26-B010-S013",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 94.86
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00607",
+   "specimen_id": "PC26-B011-S018",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 23.4202,
+    "strength_mpa": 484.3984
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00609",
+   "specimen_id": "PC26-B028-S015",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 26.1478,
+    "strength_mpa": 354.232
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00611",
+   "specimen_id": "PC26-B005-S027",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 21.9113,
+    "strength_mpa": 472.703
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00612",
+   "specimen_id": "PC26-B008-S016",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 60.7278,
+    "strength_mpa": 711.7183
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "control_chart"
+   ],
+   "record_id": "R00613",
+   "specimen_id": "PC26-B023-S010",
+   "status": "quarantined",
+   "test_date": "2026-09-22",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 32.7988,
+    "strength_mpa": 356.1666
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00634",
+   "specimen_id": "PC26-B913-S023",
+   "status": "quarantined",
+   "test_date": "2026-09-23",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 2.683
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00653",
+   "specimen_id": "PC26-B029-S002",
+   "status": "quarantined",
+   "test_date": "2026-09-24",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": 2.4987
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "wrong_standard"
+   ],
+   "record_id": "R00679",
+   "specimen_id": "PC26-B008-S017",
+   "status": "quarantined",
+   "test_date": "2026-09-25",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 2.4551
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00778",
+   "specimen_id": "PC26-B017-S021",
+   "status": "quarantined",
+   "test_date": "2026-09-28",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 27.4851,
+    "strength_mpa": 651.3518
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "DIL-01",
+   "reasons": [
+    "out_of_range:cte_ppm"
+   ],
+   "record_id": "R00851",
+   "specimen_id": "PC26-B025-S036",
+   "status": "quarantined",
+   "test_date": "2026-10-01",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 128.716
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R00864",
+   "specimen_id": "PC26-B029-S017",
+   "status": "quarantined",
+   "test_date": "2026-10-01",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 543.368,
+    "strength_mpa": 751.5677
+   }
+  },
+  {
+   "flags": [
+    "far_from_model:cte_ppm"
+   ],
+   "machine_id": "DIL-01",
+   "reasons": [],
+   "record_id": "R00889",
+   "specimen_id": "PC26-B009-S025",
+   "status": "accepted",
+   "test_date": "2026-10-02",
+   "test_type": "cte",
+   "values": {
+    "cte_ppm": 55.802
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "out_of_range:ilss_mpa"
+   ],
+   "record_id": "R00915",
+   "specimen_id": "PC26-B018-S022",
+   "status": "quarantined",
+   "test_date": "2026-10-03",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 538.665
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00916",
+   "specimen_id": "PC26-B921-S028",
+   "status": "quarantined",
+   "test_date": "2026-10-03",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": 1.4046
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R00937",
+   "specimen_id": "PC26-B028-S024",
+   "status": "quarantined",
+   "test_date": "2026-10-04",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 25576.9,
+    "strength_mpa": 313.6032
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R00958",
+   "specimen_id": "PC26-B928-S026",
+   "status": "quarantined",
+   "test_date": "2026-10-05",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": 2.0483
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R00975",
+   "specimen_id": "PC26-B028-S018",
+   "status": "quarantined",
+   "test_date": "2026-10-05",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 61.2423
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R01007",
+   "specimen_id": "PC26-B905-S042",
+   "status": "quarantined",
+   "test_date": "2026-10-06",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 58.5473
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "out_of_range:strength_mpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R01016",
+   "specimen_id": "PC26-B024-S026",
+   "status": "quarantined",
+   "test_date": "2026-10-07",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 670.1844,
+    "strength_mpa": 28.0706
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-01",
+   "reasons": [
+    "out_of_range:modulus_gpa",
+    "implausible_ratio"
+   ],
+   "record_id": "R01035",
+   "specimen_id": "PC26-B026-S027",
+   "status": "quarantined",
+   "test_date": "2026-10-07",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 43051.4,
+    "strength_mpa": 542.4515
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "duplicate_specimen"
+   ],
+   "record_id": "R01058",
+   "specimen_id": "PC26-B018-S009",
+   "status": "quarantined",
+   "test_date": "2026-10-08",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": -0.7258
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired"
+   ],
+   "record_id": "R01063",
+   "specimen_id": "PC26-B005-S044",
+   "status": "quarantined",
+   "test_date": "2026-10-08",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 20.1451,
+    "strength_mpa": 427.411
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "FPP-01",
+   "reasons": [
+    "wrong_standard"
+   ],
+   "record_id": "R01076",
+   "specimen_id": "PC26-B003-S029",
+   "status": "quarantined",
+   "test_date": "2026-10-09",
+   "test_type": "conductivity",
+   "values": {
+    "log10_sigma": 0.0408
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "lineage"
+   ],
+   "record_id": "R01079",
+   "specimen_id": "PC26-B930-S027",
+   "status": "quarantined",
+   "test_date": "2026-10-09",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 58.767
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired",
+    "control_chart"
+   ],
+   "record_id": "R01080",
+   "specimen_id": "PC26-B001-S041",
+   "status": "quarantined",
+   "test_date": "2026-10-09",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 46.7818,
+    "strength_mpa": 537.2659
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired",
+    "control_chart"
+   ],
+   "record_id": "R01081",
+   "specimen_id": "PC26-B016-S032",
+   "status": "quarantined",
+   "test_date": "2026-10-09",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 51.2051,
+    "strength_mpa": 620.0212
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired",
+    "control_chart"
+   ],
+   "record_id": "R01089",
+   "specimen_id": "PC26-B024-S027",
+   "status": "quarantined",
+   "test_date": "2026-10-09",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 30.7129,
+    "strength_mpa": 690.6457
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired"
+   ],
+   "record_id": "R01105",
+   "specimen_id": "PC26-B028-S030",
+   "status": "quarantined",
+   "test_date": "2026-10-10",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 25.0133,
+    "strength_mpa": 323.4284
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "UTM-02",
+   "reasons": [
+    "calibration_expired"
+   ],
+   "record_id": "R01113",
+   "specimen_id": "PC26-B002-S033",
+   "status": "quarantined",
+   "test_date": "2026-10-10",
+   "test_type": "tensile_0",
+   "values": {
+    "modulus_gpa": 67.1848,
+    "strength_mpa": 818.7747
+   }
+  },
+  {
+   "flags": [],
+   "machine_id": "SBS-01",
+   "reasons": [
+    "out_of_range:ilss_mpa"
+   ],
+   "record_id": "R01115",
+   "specimen_id": "PC26-B019-S026",
+   "status": "quarantined",
+   "test_date": "2026-10-10",
+   "test_type": "sbs_ilss",
+   "values": {
+    "ilss_mpa": 619.796
+   }
+  }
+ ],
+ "quarantined": 45,
+ "reasons": {
+  "calibration_expired": 6,
+  "control_chart": 11,
+  "duplicate_specimen": 7,
+  "implausible_ratio": 7,
+  "lineage": 9,
+  "out_of_range:cte_ppm": 2,
+  "out_of_range:ilss_mpa": 3,
+  "out_of_range:modulus_gpa": 7,
+  "out_of_range:strength_mpa": 3,
+  "wrong_standard": 3
+ }
+}

@@ -26,6 +26,7 @@ export type Results = {
   seeds: number[]; simulator_ms_per_design: number; feature_encoding_us: number;
   surrogates: Record<string, { buckling_error_pct?: number; fpf_error_pct?: number; coverage_90?: number; microseconds_per_design?: number; unconservative_share?: number }>;
   design: Record<string, MethodRow>;
+  heldout_design?: Record<string, MethodRow>;
   campaign: Record<string, { proven_pct: number; false_declaration_pct: number; excess_filler_pct: number | null; specimens: number; failed_specimens: number }>;
   data: Record<string, { recall_pct: number; false_quarantine_pct: number; by_fault: Record<string, string> }>;
 };

@@ -1,0 +1,2766 @@
+{
+  "campaign": {
+    "assistant": {
+      "excess_filler_pct": 18.54,
+      "failed_specimens": 1.8,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 11.2,
+      "proven_pct": 100.0,
+      "specimens": 19.8
+    },
+    "bayesian-no-physics": {
+      "excess_filler_pct": 17.275,
+      "failed_specimens": 1.0,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 13.5,
+      "proven_pct": 80.0,
+      "specimens": 21.0
+    },
+    "full-factorial": {
+      "excess_filler_pct": 183.4,
+      "failed_specimens": 6.0,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 20.0,
+      "proven_pct": 40.0,
+      "specimens": 19.6
+    },
+    "one-factor-at-a-time": {
+      "excess_filler_pct": 36.78,
+      "failed_specimens": 0.0,
+      "false_declaration_pct": 0.0,
+      "first_confirmed_after": 5.0,
+      "proven_pct": 100.0,
+      "specimens": 5.0
+    }
+  },
+  "data": {
+    "platform": {
+      "by_fault": {
+        "drift": "80/80",
+        "duplicate_id": "62/62",
+        "expired_calibration": "106/106",
+        "extra_digit": "52/59",
+        "swapped_columns": "12/12",
+        "unit_slip": "17/17",
+        "unknown_batch": "50/50",
+        "wrong_standard": "48/48"
+      },
+      "clean_records": 4166,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 434,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 98.4
+    },
+    "ranges": {
+      "by_fault": {
+        "drift": "0/80",
+        "duplicate_id": "0/62",
+        "expired_calibration": "0/106",
+        "extra_digit": "25/59",
+        "swapped_columns": "12/12",
+        "unit_slip": "17/17",
+        "unknown_batch": "0/50",
+        "wrong_standard": "0/48"
+      },
+      "clean_records": 4166,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 434,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 12.4
+    },
+    "schema": {
+      "by_fault": {
+        "drift": "0/80",
+        "duplicate_id": "0/62",
+        "expired_calibration": "0/106",
+        "extra_digit": "0/59",
+        "swapped_columns": "0/12",
+        "unit_slip": "0/17",
+        "unknown_batch": "0/50",
+        "wrong_standard": "0/48"
+      },
+      "clean_records": 4166,
+      "false_quarantine_pct": 0.0,
+      "faulty_records": 434,
+      "flagged_clean_pct": 0.0,
+      "recall_pct": 0.0
+    }
+  },
+  "design": {
+    "inverse-model": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 22.673,
+      "requests": 20,
+      "seconds_per_request": 0.158,
+      "simulations_per_request": 40.0,
+      "success_pct": 50.0
+    },
+    "platform": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 5.91,
+      "requests": 20,
+      "seconds_per_request": 5.187,
+      "simulations_per_request": 40.0,
+      "success_pct": 75.0
+    },
+    "platform-explore": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 5.066,
+      "requests": 20,
+      "seconds_per_request": 7.179,
+      "simulations_per_request": 40.0,
+      "success_pct": 80.0
+    },
+    "platform-no-inverse": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 0.179,
+      "requests": 20,
+      "seconds_per_request": 4.998,
+      "simulations_per_request": 40.0,
+      "success_pct": 90.0
+    },
+    "platform-no-retrain": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 5.724,
+      "requests": 20,
+      "seconds_per_request": 2.439,
+      "simulations_per_request": 40.0,
+      "success_pct": 70.0
+    },
+    "platform-pessimistic": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 8.244,
+      "requests": 20,
+      "seconds_per_request": 5.173,
+      "simulations_per_request": 40.0,
+      "success_pct": 80.0
+    },
+    "platform-raw-features": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 9.59,
+      "requests": 20,
+      "seconds_per_request": 3.136,
+      "simulations_per_request": 40.0,
+      "success_pct": 65.0
+    },
+    "random-search": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 15.961,
+      "requests": 20,
+      "seconds_per_request": 0.114,
+      "simulations_per_request": 40.0,
+      "success_pct": 50.0
+    },
+    "simulator-ga": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 13.39,
+      "requests": 20,
+      "seconds_per_request": 0.12,
+      "simulations_per_request": 40.0,
+      "success_pct": 50.0
+    },
+    "surrogate-trusted": {
+      "false_claim_pct": 35.0,
+      "mean_mass_gap_pct": 2.649,
+      "requests": 20,
+      "seconds_per_request": 0.433,
+      "simulations_per_request": 0.0,
+      "success_pct": 45.0
+    },
+    "surrogate-verified": {
+      "false_claim_pct": 0.0,
+      "mean_mass_gap_pct": 3.067,
+      "requests": 20,
+      "seconds_per_request": 0.559,
+      "simulations_per_request": 40.0,
+      "success_pct": 85.0
+    }
+  },
+  "feature_encoding_us": 607.74,
+  "per_seed": {
+    "101": {
+      "campaign": {
+        "_best_possible": "1.12 wt% cnt, 20 min dispersion",
+        "assistant": {
+          "declared": "1.29 wt% cnt, 47 min dispersion",
+          "excess_filler_pct": 15.2,
+          "failed_specimens": 2,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.29 wt% cnt, 17 min dispersion",
+          "excess_filler_pct": 15.2,
+          "failed_specimens": 1,
+          "first_confirmed_after": 18,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 6,
+          "first_confirmed_after": null,
+          "specimens": 18,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 33.9,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% cnt, Vf 0.54, [+45/90/0/-45/90/-45/-45/+45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 14.97,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.54, [-45/90/+45/0/+45/90/-45/+45/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 27.44,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/-45/+45/+45/-45/-45/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.01,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/+45/-45/-45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 5.0,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.62, [+45/-45/-45/+45/-45/0/90/0/0/+45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.58,
+            "seconds": 5.14,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 1.2% cnt, Vf 0.55, [+45/-45/90/-45/+45/90/+45/-45/-45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.1,
+            "seconds": 5.9,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/-45/-45/+45/0/90/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 6.91,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/+45/-45/-45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 6.57,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.61, [-45/+45/+45/-45/+45/0/-45/0/90/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 7.49,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-tough + 1.4% cnt, Vf 0.55, [+45/-45/90/-45/-45/90/+45/-45/+45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.68,
+            "seconds": 7.41,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/-45/+45/0/-45/90/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.66,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% gnp, Vf 0.49, [-45/-45/-45/+45/+45/+45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.87,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.1% gnp, Vf 0.62, [+45/-45/-45/-45/+45/0/0/90/0/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.39,
+            "seconds": 4.88,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.6% cnt, Vf 0.56, [+45/-45/-45/90/-45/-45/90/+45/+45/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.26,
+            "seconds": 4.89,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/+45/-45/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.39,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 1.98,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.8% gnp, Vf 0.62, [+45/-45/-45/-45/+45/+45/0/0/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.41,
+            "seconds": 2.66,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 3.0% cnt, Vf 0.55, [+45/-45/-45/-45/90/90/+45/-45/+45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.32,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.1% cnt, Vf 0.45, [+45/+45/-45/-45/-45/+45/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.19,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [-45/-45/90/+45/+45/+45/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 4.97,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.0% gnp, Vf 0.65, [-45/-45/+45/+45/0/90/0/0/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.42,
+            "seconds": 5.6,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.8% cnt, Vf 0.56, [-45/+45/90/-45/+45/90/-45/-45/+45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.53,
+            "seconds": 5.41,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/+45/-45/90/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.85,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% cnt, Vf 0.45, [-45/+45/+45/-45/-45/90/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 3.17,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.24,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.8% cnt, Vf 0.57, [-45/+45/+45/-45/90/+45/90/-45/0/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.87,
+            "seconds": 2.9,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.53, [-45/0/0/-45/90/+45/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.98,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.53, [-45/0/0/-45/90/+45/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.89,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-tough + 1.1% cnt, Vf 0.55, [+45/-45/+45/-45/0/-45/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.74,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 0.6% cnt, Vf 0.52, [-45/-45/+45/0/+45/+45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 14.57,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.6% cnt, Vf 0.49, [+45/+45/-45/90/-45/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.49,
+            "seconds": 0.39,
+            "sims": 0,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [-45/90/90/+45/+45/-45/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 0.36,
+            "sims": 0,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.9% gnp, Vf 0.65, [-45/+45/-45/+45/0/0/90/0/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.36,
+            "seconds": 0.42,
+            "sims": 0,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-tough + 0.7% cnt, Vf 0.59, [+45/90/-45/90/0/-45/+45/+45/-45/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.39,
+            "sims": 0,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.6% cnt, Vf 0.49, [+45/+45/-45/90/-45/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.49,
+            "seconds": 0.52,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [-45/90/90/+45/+45/-45/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.59,
+            "seconds": 0.46,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.64, [-45/+45/-45/+45/0/0/90/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.12,
+            "seconds": 0.54,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-tough + 1.1% cnt, Vf 0.59, [-45/90/-45/90/0/-45/+45/+45/-45/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.07,
+            "seconds": 0.51,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ]
+      },
+      "seconds": 227.6
+    },
+    "102": {
+      "campaign": {
+        "_best_possible": "1.10 wt% cnt, 20 min dispersion",
+        "assistant": {
+          "declared": "1.15 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 4.5,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 15,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.19 wt% cnt, 26 min dispersion",
+          "excess_filler_pct": 8.2,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": "3.00 wt% gnp, 60 min dispersion",
+          "excess_filler_pct": 172.7,
+          "failed_specimens": 5,
+          "first_confirmed_after": 20,
+          "specimens": 20,
+          "truly_meets": true
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 36.4,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.8% cnt, Vf 0.54, [+45/0/-45/90/90/-45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.31,
+            "seconds": 0.2,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.55, [+45/0/-45/90/90/-45/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 29.01,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.22,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/0/-45/-45/90/90/90/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.85,
+            "seconds": 5.15,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [-45/+45/-45/+45/+45/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.48,
+            "seconds": 5.24,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.2,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.4% cnt, Vf 0.55, [-45/+45/-45/90/+45/-45/-45/+45/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.9,
+            "seconds": 6.04,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/-45/-45/90/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.85,
+            "seconds": 7.14,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.50, [-45/-45/90/90/90/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.89,
+            "seconds": 7.44,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 7.97,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.1% cnt, Vf 0.55, [-45/+45/90/-45/-45/+45/90/+45/+45/0/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.82,
+            "seconds": 7.54,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.7% cnt, Vf 0.54, [-45/+45/-45/+45/-45/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.99,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.50, [-45/-45/90/90/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.19,
+            "seconds": 4.63,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.6% gnp, Vf 0.62, [-45/+45/+45/+45/-45/0/-45/0/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.6,
+            "seconds": 5.34,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 3.0% gnp, Vf 0.53, [-45/90/90/+45/-45/90/+45/+45/0/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.25,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.0% cnt, Vf 0.45, [+45/+45/+45/+45/-45/0/-45/-45/90/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.85,
+            "seconds": 2.47,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% cnt, Vf 0.45, [+45/-45/-45/0/+45/-45/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.48,
+            "seconds": 2.22,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.74,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.7% cnt, Vf 0.55, [-45/-45/+45/+45/90/90/-45/+45/-45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.77,
+            "seconds": 2.75,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.2% cnt, Vf 0.45, [+45/-45/+45/0/90/0/90/-45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.85,
+            "seconds": 5.89,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [+45/-45/-45/+45/90/90/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.48,
+            "seconds": 5.32,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 4.95,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.0% cnt, Vf 0.58, [-45/+45/90/90/-45/90/+45/0/-45/0/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.74,
+            "seconds": 5.31,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/90/-45/90/+45/-45/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 20.85,
+            "seconds": 3.26,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [-45/+45/-45/+45/+45/90/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.48,
+            "seconds": 3.23,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.1,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.6% cnt, Vf 0.56, [-45/90/90/90/+45/0/-45/90/0/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.26,
+            "seconds": 3.04,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.4% gnp, Vf 0.63, [+45/90/-45/0/0/90/-45/0/+45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 42.57,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 0.7% cnt, Vf 0.53, [-45/+45/0/-45/0/+45/-45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 28.47,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-tough + 2.1% cnt, Vf 0.53, [+45/+45/0/-45/-45/-45/0/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 13.04,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.8% gnp, Vf 0.48, [-45/90/+45/+45/-45/-45/-45/0/+45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 25.43,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% cnt, Vf 0.59, [+45/-45/-45/90/0/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.22,
+            "seconds": 0.51,
+            "sims": 0,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% gnp, Vf 0.59, [+45/-45/90/-45/90/+45/0/0]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.37,
+            "sims": 0,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.51,
+            "sims": 0,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.9% gnp, Vf 0.57, [-45/90/90/90/0/90/-45/+45/0/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.58,
+            "seconds": 0.47,
+            "sims": 0,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% cnt, Vf 0.59, [+45/-45/-45/90/0/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.22,
+            "seconds": 0.69,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% gnp, Vf 0.64, [+45/-45/90/-45/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.48,
+            "seconds": 0.49,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.59,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.9% gnp, Vf 0.57, [-45/90/90/90/0/90/-45/+45/0/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.58,
+            "seconds": 0.77,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ]
+      },
+      "seconds": 239.2
+    },
+    "103": {
+      "campaign": {
+        "_best_possible": "1.02 wt% cnt, 22 min dispersion",
+        "assistant": {
+          "declared": "1.28 wt% cnt, 28 min dispersion",
+          "excess_filler_pct": 25.5,
+          "failed_specimens": 1,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.13 wt% cnt, 16 min dispersion",
+          "excess_filler_pct": 10.8,
+          "failed_specimens": 1,
+          "first_confirmed_after": 9,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": "3.00 wt% gnp, 60 min dispersion",
+          "excess_filler_pct": 194.1,
+          "failed_specimens": 6,
+          "first_confirmed_after": 20,
+          "specimens": 20,
+          "truly_meets": true
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 47.1,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% cnt, Vf 0.56, [-45/90/0/+45/+45/0/-45/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 15.77,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.56, [-45/+45/90/0/0/+45/-45/-45/+45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 29.04,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/-45/-45/0/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 5.21,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.3% cnt, Vf 0.49, [-45/-45/-45/+45/+45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.66,
+            "seconds": 4.73,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.4% gnp, Vf 0.62, [+45/-45/+45/+45/-45/0/-45/90/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.4,
+            "seconds": 5.31,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 1.6% cnt, Vf 0.55, [-45/-45/90/+45/90/90/+45/0/+45/-45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.73,
+            "seconds": 4.84,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/-45/0/0/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 7.24,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.7% cnt, Vf 0.52, [-45/-45/90/+45/+45/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.69,
+            "seconds": 6.59,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.61, [+45/-45/-45/-45/+45/+45/0/90/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 7.56,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.7% cnt, Vf 0.56, [-45/+45/90/90/90/-45/0/+45/-45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.85,
+            "seconds": 7.28,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/-45/-45/+45/-45/0/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.82,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.3% gnp, Vf 0.49, [-45/-45/-45/+45/+45/+45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.78,
+            "seconds": 4.49,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.52,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.8% gnp, Vf 0.53, [-45/90/-45/90/+45/+45/-45/+45/+45/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.49,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/-45/-45/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 2.5,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.53, [-45/-45/90/+45/+45/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.17,
+            "seconds": 2.08,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.3% gnp, Vf 0.64, [+45/-45/-45/+45/+45/-45/0/90/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.32,
+            "seconds": 2.75,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 1.5% cnt, Vf 0.55, [-45/-45/90/+45/+45/90/-45/+45/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.78,
+            "seconds": 2.49,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.1% cnt, Vf 0.45, [+45/+45/+45/90/-45/-45/-45/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 5.13,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/+45/-45/+45/-45/-45/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 23.84,
+            "seconds": 5.12,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 1.0% gnp, Vf 0.65, [-45/+45/+45/-45/+45/-45/0/90/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.3,
+            "seconds": 5.31,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 1.1% cnt, Vf 0.56, [-45/90/+45/90/+45/-45/-45/90/0/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.18,
+            "seconds": 5.38,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/+45/-45/-45/-45/0/-45/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 3.05,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% gnp, Vf 0.45, [+45/+45/-45/-45/-45/90/90/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 23.84,
+            "seconds": 3.24,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.21,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 0.5% cnt, Vf 0.56, [-45/90/+45/+45/-45/+45/-45/90/0/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.1,
+            "seconds": 3.07,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.5% gnp, Vf 0.60, [+45/0/-45/0/90/+45/-45/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.03,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% gnp, Vf 0.65, [-45/0/+45/-45/+45/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 6.92,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-hs/epoxy-std + 2.1% gnp, Vf 0.45, [+45/90/90/-45/+45/-45/+45/-45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.8,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 0.9% gnp, Vf 0.52, [-45/0/+45/+45/-45/90/+45/-45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 15.41,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.3% cnt, Vf 0.49, [+45/90/-45/90/0/+45/-45/+45/-45]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.37,
+            "sims": 0,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.2% gnp, Vf 0.54, [-45/+45/+45/-45/90/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.46,
+            "sims": 0,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.4,
+            "sims": 0,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.1% gnp, Vf 0.57, [-45/+45/90/-45/+45/90/+45/-45/0/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.48,
+            "seconds": 0.52,
+            "sims": 0,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.8% cnt, Vf 0.49, [+45/90/-45/90/0/+45/-45/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.49,
+            "seconds": 0.48,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.7% gnp, Vf 0.55, [-45/-45/-45/+45/90/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.06,
+            "seconds": 0.6,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.54,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.1% gnp, Vf 0.57, [-45/+45/90/-45/+45/90/+45/-45/0/-45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.48,
+            "seconds": 0.57,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ]
+      },
+      "seconds": 223.5
+    },
+    "104": {
+      "campaign": {
+        "_best_possible": "1.06 wt% cnt, 20 min dispersion",
+        "assistant": {
+          "declared": "1.36 wt% cnt, 46 min dispersion",
+          "excess_filler_pct": 28.3,
+          "failed_specimens": 4,
+          "first_confirmed_after": 11,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": "1.43 wt% cnt, 35 min dispersion",
+          "excess_filler_pct": 34.9,
+          "failed_specimens": 1,
+          "first_confirmed_after": 18,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 6,
+          "first_confirmed_after": null,
+          "specimens": 20,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 41.5,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.1% cnt, Vf 0.54, [+45/90/-45/0/90/90/0/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 3.62,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.0% cnt, Vf 0.55, [-45/90/+45/90/0/+45/-45/0/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 28.21,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.16,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.14,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [-45/+45/+45/-45/0/0/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.24,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/-45/+45/+45/-45/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.85,
+            "seconds": 4.66,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.61,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.03,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/-45/+45/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 6.72,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/-45/+45/-45/+45/0/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.85,
+            "seconds": 6.58,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.9% gnp, Vf 0.65, [-45/-45/0/+45/+45/0/0/0/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.33,
+            "seconds": 8.35,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 7.47,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/-45/+45/-45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.75,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.5% gnp, Vf 0.49, [-45/-45/-45/+45/+45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.85,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.8% gnp, Vf 0.61, [+45/-45/-45/+45/-45/0/0/+45/0/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.46,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.3,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [-45/+45/+45/-45/0/0/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.47,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/-45/90/+45/0/90/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.85,
+            "seconds": 2.29,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.56,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.77,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.1% cnt, Vf 0.45, [+45/-45/+45/+45/-45/0/-45/90/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.93,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/+45/-45/0/-45/90/0/0/+45/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 23.17,
+            "seconds": 5.21,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.6% gnp, Vf 0.65, [-45/+45/+45/-45/90/0/0/0/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.29,
+            "seconds": 5.29,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 4.85,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/-45/-45/90/0/90/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 2.97,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% cnt, Vf 0.45, [+45/+45/+45/-45/-45/-45/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 23.17,
+            "seconds": 3.04,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.39,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.5,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-tough + 2.5% cnt, Vf 0.55, [-45/+45/0/90/0/90/0/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 27.71,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough, Vf 0.56, [+45/90/-45/90/90/+45/90/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 16.56,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.0% cnt, Vf 0.56, [+45/90/-45/-45/0/-45/+45/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 4.49,
+            "seconds": 0.13,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-hs/epoxy-tough + 2.2% cnt, Vf 0.62, [-45/90/90/0/90/90/+45/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 32.99,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-tough + 1.8% cnt, Vf 0.45, [-45/+45/90/-45/-45/+45/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.75,
+            "seconds": 0.49,
+            "sims": 0,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 1.9% gnp, Vf 0.53, [-45/90/+45/-45/90/0/+45/90]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.35,
+            "sims": 0,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.8% gnp, Vf 0.65, [+45/-45/-45/0/-45/90/90/0/+45/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.46,
+            "seconds": 0.43,
+            "sims": 0,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.4,
+            "sims": 0,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-tough + 1.8% cnt, Vf 0.45, [-45/+45/90/-45/-45/+45/90/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.75,
+            "seconds": 0.52,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-tough + 2.0% gnp, Vf 0.55, [-45/90/90/-45/0/+45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.98,
+            "seconds": 0.5,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.8% gnp, Vf 0.65, [+45/-45/-45/0/-45/90/90/0/0/0/+45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.21,
+            "seconds": 0.64,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.51,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ]
+      },
+      "seconds": 225.1
+    },
+    "105": {
+      "campaign": {
+        "_best_possible": "1.20 wt% cnt, 19 min dispersion",
+        "assistant": {
+          "declared": "1.43 wt% cnt, 45 min dispersion",
+          "excess_filler_pct": 19.2,
+          "failed_specimens": 1,
+          "first_confirmed_after": 12,
+          "specimens": 21,
+          "truly_meets": true
+        },
+        "bayesian-no-physics": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 1,
+          "first_confirmed_after": null,
+          "specimens": 21,
+          "truly_meets": false
+        },
+        "full-factorial": {
+          "declared": null,
+          "excess_filler_pct": null,
+          "failed_specimens": 7,
+          "first_confirmed_after": null,
+          "specimens": 20,
+          "truly_meets": false
+        },
+        "one-factor-at-a-time": {
+          "declared": "1.50 wt% cnt, 20 min dispersion",
+          "excess_filler_pct": 25.0,
+          "failed_specimens": 0,
+          "first_confirmed_after": 5,
+          "specimens": 5,
+          "truly_meets": true
+        }
+      },
+      "design": {
+        "inverse-model": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.7% cnt, Vf 0.53, [+45/0/-45/90/90/0/-45/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 14.79,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std, Vf 0.54, [+45/90/-45/0/0/-45/-45/90/+45/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 38.57,
+            "seconds": 0.2,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.17,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.15,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/90/-45/-45/+45/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 4.94,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% gnp, Vf 0.45, [+45/-45/+45/-45/-45/90/+45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 4.78,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 5.83,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 4.88,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-explore": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/90/-45/0/90/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 6.57,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% cnt, Vf 0.45, [+45/-45/+45/-45/-45/90/0/0/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 6.72,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 7.2,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 6.84,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-inverse": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.1% gnp, Vf 0.45, [+45/+45/-45/+45/-45/-45/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.61,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% cnt, Vf 0.52, [-45/90/-45/+45/-45/0/+45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.89,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.9% gnp, Vf 0.62, [+45/-45/-45/+45/-45/0/+45/90/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 5.3,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.3% gnp, Vf 0.54, [+45/-45/90/90/-45/+45/-45/-45/+45/+45/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.0,
+            "seconds": 4.98,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-no-retrain": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/-45/-45/0/0/0/90/0/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 2.27,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% gnp, Vf 0.45, [+45/-45/+45/-45/-45/90/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 2.4,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.32,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 2.36,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-pessimistic": [
+          {
+            "claim": "carbon-im/epoxy-std + 1.0% cnt, Vf 0.45, [+45/+45/-45/+45/90/0/-45/0/0/-45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 5.25,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% cnt, Vf 0.45, [-45/+45/-45/+45/90/0/90/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 4.61,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 4.9,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 4.83,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "platform-raw-features": [
+          {
+            "claim": "carbon-im/epoxy-std + 0.9% cnt, Vf 0.45, [+45/+45/+45/-45/0/-45/0/-45/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 11.11,
+            "seconds": 3.04,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.0% gnp, Vf 0.45, [-45/+45/+45/-45/-45/+45/0/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 3.16,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.18,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 3.08,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "random-search": [
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.51, [-45/0/90/90/+45/-45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 2.48,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 2.9% gnp, Vf 0.51, [-45/0/90/90/+45/-45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 12.0,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "simulator-ga": [
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.48, [-45/0/90/90/+45/-45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.02,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.48, [-45/0/90/0/+45/-45/90/+45/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 10.41,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.11,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.12,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-trusted": [
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.47, [-45/90/-45/+45/+45/-45/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.91,
+            "seconds": 0.38,
+            "sims": 0,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.1% gnp, Vf 0.45, [+45/90/-45/90/90/0/0/90/0]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.45,
+            "sims": 0,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": null,
+            "claimed": false,
+            "false_claim": false,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.41,
+            "sims": 0,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.1% gnp, Vf 0.55, [+45/90/-45/-45/-45/+45/+45/0/90/-45/+45/0]s",
+            "claimed": true,
+            "false_claim": true,
+            "feasible": false,
+            "mass_gap_pct": null,
+            "seconds": 0.59,
+            "sims": 0,
+            "spec": "battery-tray-floor"
+          }
+        ],
+        "surrogate-verified": [
+          {
+            "claim": "carbon-im/epoxy-std + 3.0% gnp, Vf 0.47, [-45/90/-45/+45/+45/-45/+45/90/0]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 0.91,
+            "seconds": 0.49,
+            "sims": 40,
+            "spec": "lightning-zone-1a-skin"
+          },
+          {
+            "claim": "carbon-im/epoxy-std + 0.6% gnp, Vf 0.45, [-45/90/+45/90/90/0/90/0/90]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 9.29,
+            "seconds": 0.52,
+            "sims": 40,
+            "spec": "pressure-bulkhead-web"
+          },
+          {
+            "claim": "glass-e/epoxy-std + 0.7% gnp, Vf 0.64, [+45/+45/-45/-45/0/0/0/0/-45/90/90/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.56,
+            "seconds": 0.54,
+            "sims": 40,
+            "spec": "sensor-window-frame"
+          },
+          {
+            "claim": "carbon-hs/epoxy-std + 2.9% cnt, Vf 0.59, [+45/90/-45/90/-45/0/-45/+45/+45/0/-45/+45]s",
+            "claimed": true,
+            "false_claim": false,
+            "feasible": true,
+            "mass_gap_pct": 1.86,
+            "seconds": 0.71,
+            "sims": 40,
+            "spec": "battery-tray-floor"
+          }
+        ]
+      },
+      "seconds": 219.1
+    }
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "simulator_ms_per_design": 2.795,
+  "surrogates": {
+    "closed-form-buckling": {
+      "buckling_error_pct": 4.27,
+      "unconservative_share": 0.462
+    },
+    "deep-ensemble": {
+      "buckling_error_pct": 1.498,
+      "coverage_90": 0.954,
+      "fpf_error_pct": 3.418,
+      "microseconds_per_design": 8.26,
+      "r2": {
+        "Ex_gpa": 1.0,
+        "buckling_factor": 0.999,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.991,
+        "k_x": 1.0,
+        "log10_sigma_z": 1.0
+      }
+    },
+    "deep-ensemble-raw-features": {
+      "buckling_error_pct": 4.484,
+      "coverage_90": 0.922,
+      "fpf_error_pct": 5.284,
+      "microseconds_per_design": 8.08,
+      "r2": {
+        "Ex_gpa": 1.0,
+        "buckling_factor": 0.996,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.973,
+        "k_x": 1.0,
+        "log10_sigma_z": 0.931
+      }
+    },
+    "gaussian-process-500": {
+      "buckling_error_pct": 2.894,
+      "coverage_90": 0.914,
+      "fpf_error_pct": 13.408,
+      "microseconds_per_design": 168.58,
+      "r2": {
+        "Ex_gpa": 0.999,
+        "buckling_factor": 0.998,
+        "cte_x_ppm": 0.999,
+        "cte_y_ppm": 0.999,
+        "fpf_factor": 0.885,
+        "k_x": 1.0,
+        "log10_sigma_z": 0.998
+      }
+    },
+    "single-mlp": {
+      "buckling_error_pct": 2.322,
+      "fpf_error_pct": 3.71,
+      "microseconds_per_design": 2.52,
+      "r2": {
+        "Ex_gpa": 1.0,
+        "buckling_factor": 0.999,
+        "cte_x_ppm": 1.0,
+        "cte_y_ppm": 1.0,
+        "fpf_factor": 0.99,
+        "k_x": 1.0,
+        "log10_sigma_z": 0.999
+      }
+    }
+  },
+  "world": "heldout"
+}

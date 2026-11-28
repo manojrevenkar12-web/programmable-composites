@@ -17,5 +17,13 @@ on its own.
 - The proposals seed the genetic search on the forward ensemble; the simulator decides.
 
 ## Consequences
-Seeding helps where the feasible region is small (the `platform-no-inverse` ablation is shown in every
-report). The inverse model alone is reported honestly as weak.
+On the dev seeds seeding helped slightly (`platform-no-inverse` was 4.2% above best known against 3.2%). The inverse model alone is reported honestly as weak.
+
+## Held-out result (2026-11-28, locked)
+Seeding did not generalise. On the held-out sets the inverse model alone met none of the
+`sensor-window-frame` and `battery-tray-floor` requests, and seeding the search with its proposals cut
+the platform to 75% of requests met, against 90% without seeding and 85% for the plain verified
+surrogate search. No false claims either way. Next step, on new dev seeds: seed only part of the
+population from the inverse model (the rest random or from verified designs), and drop the seeds when
+the forward ensemble rates them poorly. The held-out sets cannot be used for that tuning; they move to
+dev and new held-out sets get written (AGENTS.md, invariant 8).
